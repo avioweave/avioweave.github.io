@@ -34,6 +34,11 @@
       "id": "tools",
       "title": "Tools",
       "blurb": "Helpers for adding new hardware to the family."
+    },
+    {
+      "id": "brand",
+      "title": "Brand",
+      "blurb": "The AvioWeave icon, logos, colors and type, with guidelines for using them."
     }
   ],
   "repos": [
@@ -57,7 +62,7 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "https://avioweave.github.io/sim/",
-      "version": "v0.2.3",
+      "version": "v0.2.4",
       "imageSource": "https://repository-images.githubusercontent.com/1516254217/88ff6c91-74fa-496b-95a7-f7de513e0398",
       "image": "img/sim.jpg"
     },
@@ -522,6 +527,27 @@
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1514259890/59c5ed36-bbab-4d63-87d5-a3ef2d3f2f7a",
       "image": "img/usb-tester.jpg"
+    },
+    {
+      "name": "brand-kit",
+      "group": "brand",
+      "title": "AvioWeave Brand Kit",
+      "blurb": "The icon, logos, colors, type and backgrounds, with guidelines and downloads",
+      "alt": "The AvioWeave icon, a white jet climbing out of blue and cyan woven ribbons, beside the AvioWeave wordmark.",
+      "url": "https://github.com/avioweave/brand-kit",
+      "description": "AvioWeave brand kit: the icon, logos, colors, type and backgrounds, with guidelines and downloads.",
+      "topics": [
+        "brand",
+        "brand-guidelines",
+        "design-tokens",
+        "flight-simulator",
+        "logo"
+      ],
+      "pushed": "2026-12-29",
+      "archived": false,
+      "demo": "https://avioweave.github.io/brand-kit/",
+      "version": "v0.1.0",
+      "image": "img/brand-kit.jpg"
     }
   ]
 }

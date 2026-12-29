@@ -3,7 +3,7 @@
 [![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](brand/social-preview-640.jpg)](https://avioweave.github.io/)
 
 The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
-<!-- count -->21<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
+<!-- count -->22<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
 Each one lives in its own repository in the [avioweave organization](https://github.com/avioweave) with its own README,
 demo and MIT license, so you can take a single piece (say, the yoke reader or the flight instruments) without the rest.
 
@@ -31,7 +31,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.2.3` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
+| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.2.4` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
 | [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.3.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
 | [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
@@ -87,6 +87,14 @@ Helpers for adding new hardware to the family.
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave USB Tester](https://github.com/avioweave/usb-tester) | A web page for finding out what an unknown USB device says | [Open](https://avioweave.github.io/usb-tester/) |
+
+### Brand
+
+The AvioWeave icon, logos, colors and type, with guidelines for using them.
+
+| Repository | What it is | Live demo |
+| --- | --- | --- |
+| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.1.0` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
 <!-- repos:end -->
 
 ## How the pieces fit together
