@@ -31,7 +31,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.3.0` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
+| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.3.1` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
 | [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.7.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
 | [AvioWeave Maps](https://github.com/avioweave/maps) `v0.1.3` | World-wide ground material cells (grass, forest, fields, pavement, water) by coordinates; the sim's ground comes from them | [Open](https://avioweave.github.io/maps/) |
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
@@ -40,6 +40,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 | [AvioWeave Trees](https://github.com/avioweave/trees) `v0.3.0` | Procedural three.js trees: 43 species (palms too), light through the leaves, wind up to hurricanes, blossoms, seeds, nuts and cones through the year, levels of detail and a forest renderer | [Open](https://avioweave.github.io/trees/) |
 | [AvioWeave Materials](https://github.com/avioweave/materials) `v0.1.1` | Shared three.js materials and shader chunks, with a catalog to copy from | [Open](https://avioweave.github.io/materials/) |
 | [AvioWeave Surfaces](https://github.com/avioweave/surfaces) `v0.1.0` | Procedural three.js ground: grass, fields, rocks and boulders, soil, forest floor, sand, river rocks, snow, through the seasons | [Open](https://avioweave.github.io/surfaces/) |
+| [AvioWeave Railroad](https://github.com/avioweave/railroad) `v0.1.0` | Procedural three.js railroad models: track that looks active, lightly used or disused, turnouts and yard ladders, signals, crossing gates, timber and steel trestles that follow a curve, depots and seeded rolling stock | [Open](https://avioweave.github.io/railroad/) |
 | [AvioWeave Plants](https://github.com/avioweave/plants) `v0.1.0` | Procedural three.js wildflowers, weeds, ferns, grasses and vines: 41 species through the year by date and zone, wind, distance tiers | [Open](https://avioweave.github.io/plants/) |
 
 ### Cockpit and instruments
@@ -100,14 +101,6 @@ The AvioWeave icon, logos, colors and type, with guidelines for using them.
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.2.0` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
-
-### New
-
-Recently published, not sorted into a group yet.
-
-| Repository | What it is | Live demo |
-| --- | --- | --- |
-| [AvioWeave Railroad](https://github.com/avioweave/railroad) | Procedural three.js railroad models: track with active/light/disused wear, turnouts, signals, crossing gates, trestles, depots and rolling stock. Part of AvioWeave. | [Open](https://avioweave.github.io/railroad/) |
 <!-- repos:end -->
 
 ## How the pieces fit together

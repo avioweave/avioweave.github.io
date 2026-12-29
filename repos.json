@@ -67,7 +67,7 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "https://avioweave.github.io/sim/",
-      "version": "v0.3.0",
+      "version": "v0.3.1",
       "imageSource": "https://repository-images.githubusercontent.com/1516254217/88ff6c91-74fa-496b-95a7-f7de513e0398",
       "image": "img/sim.jpg"
     },
@@ -116,7 +116,8 @@
       "archived": false,
       "demo": "https://avioweave.github.io/maps/",
       "version": "v0.1.3",
-      "image": ""
+      "image": "img/maps.jpg",
+      "imageSource": "https://repository-images.githubusercontent.com/1517216015/c81a655a-7912-481c-a011-d27464f38a76"
     },
     {
       "name": "hangar",
@@ -216,7 +217,7 @@
       "demo": "https://avioweave.github.io/trees/",
       "version": "v0.3.0",
       "image": "img/trees.jpg",
-      "imageSource": "https://repository-images.githubusercontent.com/1517117030/fa92f606-ce4b-4111-b1d8-a7af9cc44165"
+      "imageSource": "https://repository-images.githubusercontent.com/1517117030/e9323a68-83c5-4b6e-91e2-cc343c252872"
     },
     {
       "name": "materials",
@@ -265,6 +266,29 @@
       "imageSource": "https://repository-images.githubusercontent.com/1517191886/c69782ba-e2a0-43e4-96bb-4aff065eb94b"
     },
     {
+      "name": "railroad",
+      "group": "sim-and-world",
+      "title": "AvioWeave Railroad",
+      "blurb": "Procedural three.js railroad models: track that looks active, lightly used or disused, turnouts and yard ladders, signals, crossing gates, timber and steel trestles that follow a curve, depots and seeded rolling stock",
+      "alt": "AvioWeave Railroad: tracks, trestles and trains. A yellow diesel locomotive leads a freight train of boxcars across a steel trestle over a river gorge at sunset, with a white airplane icon in the corner.",
+      "url": "https://github.com/avioweave/railroad",
+      "description": "Procedural three.js railroad models: track with active/light/disused wear, turnouts, signals, crossing gates, trestles, depots and rolling stock. Part of AvioWeave.",
+      "topics": [
+        "avioweave",
+        "procedural-generation",
+        "railroad",
+        "threejs",
+        "train-simulator",
+        "webgl"
+      ],
+      "pushed": "2026-12-29",
+      "archived": false,
+      "demo": "https://avioweave.github.io/railroad/",
+      "version": "v0.1.0",
+      "image": "img/railroad.jpg",
+      "imageSource": "https://repository-images.githubusercontent.com/1517208226/2e23f0cc-03f6-44bc-ba23-606b84eb7844"
+    },
+    {
       "name": "plants",
       "group": "sim-and-world",
       "title": "AvioWeave Plants",
@@ -285,7 +309,8 @@
       "archived": false,
       "demo": "https://avioweave.github.io/plants/",
       "version": "v0.1.0",
-      "image": ""
+      "image": "img/plants.jpg",
+      "imageSource": "https://repository-images.githubusercontent.com/1517228126/201fcdb6-2b90-43db-a788-29ebdb304851"
     },
     {
       "name": "cockpit",
@@ -667,21 +692,6 @@
       "version": "v0.2.0",
       "image": "img/brand-kit.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517161867/1ca3e155-1640-461b-b1e3-854cba42ea45"
-    },
-    {
-      "name": "railroad",
-      "group": "new",
-      "title": "AvioWeave Railroad",
-      "blurb": "Procedural three.js railroad models: track with active/light/disused wear, turnouts, signals, crossing gates, trestles, depots and rolling stock. Part of AvioWeave.",
-      "alt": "",
-      "url": "https://github.com/avioweave/railroad",
-      "description": "Procedural three.js railroad models: track with active/light/disused wear, turnouts, signals, crossing gates, trestles, depots and rolling stock. Part of AvioWeave.",
-      "topics": [],
-      "pushed": "2026-12-29",
-      "archived": false,
-      "demo": "https://avioweave.github.io/railroad/",
-      "version": "",
-      "image": ""
     }
   ]
 }
