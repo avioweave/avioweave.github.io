@@ -187,9 +187,31 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "https://avioweave.github.io/trees/",
-      "version": "v0.1.0",
+      "version": "v0.1.1",
       "image": "img/trees.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517117030/fa92f606-ce4b-4111-b1d8-a7af9cc44165"
+    },
+    {
+      "name": "materials",
+      "group": "sim-and-world",
+      "title": "AvioWeave Materials",
+      "blurb": "Shared three.js materials and shader chunks, with a catalog to copy from",
+      "alt": "",
+      "url": "https://github.com/avioweave/materials",
+      "description": "AvioWeave Materials: shared three.js materials and shader chunks (GLSL noise, stochastic tiling, fog, dither LOD fade; paint, metal, glass, rubber, plastic, fabric, wood, concrete, asphalt, brick; lights, water, snow) with a catalog demo. Part of the AvioWeave family.",
+      "topics": [
+        "avioweave",
+        "glsl",
+        "materials",
+        "pbr",
+        "shaders",
+        "threejs"
+      ],
+      "pushed": "2026-12-29",
+      "archived": false,
+      "demo": "https://avioweave.github.io/materials/",
+      "version": "v0.1.0",
+      "image": ""
     },
     {
       "name": "cockpit",

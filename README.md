@@ -3,7 +3,7 @@
 [![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](brand/social-preview-640.jpg)](https://avioweave.github.io/)
 
 The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
-<!-- count -->22<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
+<!-- count -->23<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
 Each one lives in its own repository in the [avioweave organization](https://github.com/avioweave) with its own README,
 demo and MIT license, so you can take a single piece (say, the yoke reader or the flight instruments) without the rest.
 
@@ -36,7 +36,8 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
 | [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
 | [AvioWeave People](https://github.com/avioweave/people) `v0.3.0` | Rigged 3D characters for browser games and flight demos | [Open](https://avioweave.github.io/people/) |
-| [AvioWeave Trees](https://github.com/avioweave/trees) `v0.1.0` | Procedural three.js trees: 33 species through every season, with levels of detail and a forest renderer | [Open](https://avioweave.github.io/trees/) |
+| [AvioWeave Trees](https://github.com/avioweave/trees) `v0.1.1` | Procedural three.js trees: 33 species through every season, with levels of detail and a forest renderer | [Open](https://avioweave.github.io/trees/) |
+| [AvioWeave Materials](https://github.com/avioweave/materials) `v0.1.0` | Shared three.js materials and shader chunks, with a catalog to copy from | [Open](https://avioweave.github.io/materials/) |
 
 ### Cockpit and instruments
 
