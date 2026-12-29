@@ -32,7 +32,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave Sim](https://github.com/avioweave/sim) `v0.2.3` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
-| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.1.1` | Free aerial imagery turned into small material maps for browser flight sims |  |
+| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.3.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
 | [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
 | [AvioWeave People](https://github.com/avioweave/people) `v0.3.0` | Rigged 3D characters for browser games and flight demos | [Open](https://avioweave.github.io/people/) |
@@ -70,7 +70,7 @@ Sound for a browser sim.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Radio Chatter](https://github.com/avioweave/radio-chatter) `v0.1.1` | Believable radio traffic for a small airport in a browser sim | [Open](https://avioweave.github.io/radio-chatter/) |
+| [AvioWeave Radio Chatter](https://github.com/avioweave/radio-chatter) `v0.2.0` | Believable radio traffic for a small airport in a browser sim | [Open](https://avioweave.github.io/radio-chatter/) |
 
 ### Learning
 
