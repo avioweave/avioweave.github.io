@@ -92,7 +92,7 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "",
-      "version": "v0.7.0",
+      "version": "v0.8.0",
       "imageSource": "https://repository-images.githubusercontent.com/1516951839/55591104-bb3c-4e12-81cf-2c74d44d8654",
       "image": "img/terrain.jpg"
     },
@@ -692,8 +692,9 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "https://avioweave.github.io/trace/",
-      "version": "v0.1.0",
-      "image": ""
+      "version": "v0.2.0",
+      "image": "img/trace.jpg",
+      "imageSource": "https://repository-images.githubusercontent.com/1517210022/ecf1d7c8-8ea6-48ab-b6f6-ba20955155c0"
     },
     {
       "name": "brand-kit",
@@ -716,6 +717,28 @@
       "version": "v0.2.1",
       "image": "img/brand-kit.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517161867/1ca3e155-1640-461b-b1e3-854cba42ea45"
+    },
+    {
+      "name": "astronomy",
+      "group": "sim-and-world",
+      "title": "AvioWeave Astronomy",
+      "blurb": "An accurate night sky for three.js: stars, Sun, Moon, planets, comets, Milky Way, constellations, eclipses, aurora, meteors, satellites, plus telescopes and observatories.",
+      "alt": "",
+      "url": "https://github.com/avioweave/astronomy",
+      "description": "An accurate night sky for three.js: stars, Sun, Moon, planets, comets, Milky Way, constellations, eclipses, aurora, meteors, satellites, plus telescopes and observatories.",
+      "topics": [
+        "astronomy",
+        "avioweave",
+        "flight-simulator",
+        "planetarium",
+        "three-js",
+        "threejs"
+      ],
+      "pushed": "2026-12-29",
+      "archived": false,
+      "demo": "https://avioweave.github.io/astronomy/",
+      "version": "v0.1.0",
+      "image": ""
     }
   ]
 }
