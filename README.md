@@ -2,14 +2,13 @@
 
 ![AvioWeave: browser flight simulation, one small library at a time. A grid of the family's project previews.](img/social-preview-640.jpg)
 
-AvioWeave is a family of <!-- count -->20<!-- /count --> small, reusable, open-source libraries and apps for flight
-simulation in the browser. Each one lives in its own repository with its own README, demo and MIT license, so you can
-take a single piece (say, the yoke reader or the flight instruments) without the rest.
+The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
+<!-- count -->20<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
+Each one lives in its own repository in the [avioweave organization](https://github.com/avioweave) with its own README,
+demo and MIT license, so you can take a single piece (say, the yoke reader or the flight instruments) without the rest.
 
-**Browse them all:** https://lewismoten.github.io/avioweave/
-
-**Try the sim:** [AvioWeave Sim](https://github.com/lewismoten/avioweave-sim) is a browser sim where you drive and fly
-a real county (Warren County, Virginia). Live demo: https://lewismoten.github.io/avioweave-sim/
+**Try the sim:** [AvioWeave Sim](https://github.com/avioweave/sim) is a browser sim where you drive and fly a real
+county (Warren County, Virginia). Live demo: https://avioweave.github.io/sim/
 
 ## What is in the family
 
@@ -20,7 +19,8 @@ a real county (Warren County, Virginia). Live demo: https://lewismoten.github.io
   imagery into small terrain material maps.
 - **Training.** A free ground school for student pilots, and believable radio traffic for a small airport.
 
-Plain JavaScript modules, mostly with no dependencies and no build step.
+Plain JavaScript modules, mostly with no dependencies and no build step. npm packages, when they are published, use
+the `@avioweave/<name>` scope (for example `@avioweave/yoke`).
 
 ## Repositories
 
@@ -31,11 +31,11 @@ The sim itself and the pieces that build its world: terrain, aircraft, paint and
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Sim](https://github.com/lewismoten/avioweave-sim) `v0.2.3` | Drive, fly and paddle a real US county built only from public data | [Open](https://lewismoten.github.io/avioweave-sim/) |
-| [AvioWeave Terrain](https://github.com/lewismoten/avioweave-terrain) `v0.1.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
-| [AvioWeave Hangar](https://github.com/lewismoten/avioweave-hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://lewismoten.github.io/avioweave-hangar/) |
-| [AvioWeave Liveries](https://github.com/lewismoten/avioweave-liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://lewismoten.github.io/avioweave-liveries/) |
-| [AvioWeave People](https://github.com/lewismoten/avioweave-people) `v0.3.0` | Rigged 3D characters for browser games and flight demos | [Open](https://lewismoten.github.io/avioweave-people/) |
+| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.2.3` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
+| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.1.1` | Free aerial imagery turned into small material maps for browser flight sims |  |
+| [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
+| [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
+| [AvioWeave People](https://github.com/avioweave/people) `v0.3.0` | Rigged 3D characters for browser games and flight demos | [Open](https://avioweave.github.io/people/) |
 
 ### Cockpit and instruments
 
@@ -43,8 +43,8 @@ Flight instruments drawn in the browser, and a designer for building a real pane
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Cockpit](https://github.com/lewismoten/avioweave-cockpit) `v0.4.0` | A dashboard of flight instruments drawn in the browser | [Open](https://lewismoten.github.io/avioweave-cockpit/) |
-| [AvioWeave Cockpit Designer](https://github.com/lewismoten/avioweave-cockpit-designer) `v0.4.1` | Drag-and-drop dashboards with a laser-cut panel export | [Open](https://lewismoten.github.io/avioweave-cockpit-designer/) |
+| [AvioWeave Cockpit](https://github.com/avioweave/cockpit) `v0.4.0` | A dashboard of flight instruments drawn in the browser | [Open](https://avioweave.github.io/cockpit/) |
+| [AvioWeave Cockpit Designer](https://github.com/avioweave/cockpit-designer) `v0.4.1` | Drag-and-drop dashboards with a laser-cut panel export | [Open](https://avioweave.github.io/cockpit-designer/) |
 
 ### Hardware controllers
 
@@ -52,16 +52,16 @@ Small libraries that read (and light) real USB flight hardware straight from a w
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Flight Instrument Panel](https://github.com/lewismoten/avioweave-instrument-panel) | A USB cockpit gauge screen driven from the browser | [Open](https://lewismoten.github.io/avioweave-instrument-panel/) |
-| [AvioWeave Multi Panel](https://github.com/lewismoten/avioweave-multi-panel) | A USB autopilot panel read and lit from the browser | [Open](https://lewismoten.github.io/avioweave-multi-panel/) |
-| [AvioWeave Radio Panel](https://github.com/lewismoten/avioweave-radio-panel) | A USB radio panel read and lit from the browser | [Open](https://lewismoten.github.io/avioweave-radio-panel/) |
-| [AvioWeave Switch Panel](https://github.com/lewismoten/avioweave-switch-panel) `v0.2.1` | A USB switch panel read and lit from the browser | [Open](https://lewismoten.github.io/avioweave-switch-panel/) |
-| [AvioWeave Throttle Quadrant](https://github.com/lewismoten/avioweave-throttle-quadrant) | A USB throttle quadrant read and lit from the browser | [Open](https://lewismoten.github.io/avioweave-throttle-quadrant/) |
-| [AvioWeave Power Levers](https://github.com/lewismoten/avioweave-power-levers) `v0.4.1` | A USB engine lever box read from the browser | [Open](https://lewismoten.github.io/avioweave-power-levers/) |
-| [AvioWeave Knob](https://github.com/lewismoten/avioweave-knob) `v0.2.1` | Two stacked USB knobs and a button, read from the browser | [Open](https://lewismoten.github.io/avioweave-knob/) |
-| [AvioWeave Yoke](https://github.com/lewismoten/avioweave-yoke) `v0.1.3` | A USB flight yoke with switches and a key, read from the browser | [Open](https://lewismoten.github.io/avioweave-yoke/) |
-| [AvioWeave Rudder Pedals](https://github.com/lewismoten/avioweave-rudder-pedals) `v0.1.2` | USB rudder pedals with toe brakes, read from the browser | [Open](https://lewismoten.github.io/avioweave-rudder-pedals/) |
-| [AvioWeave HOTAS](https://github.com/lewismoten/avioweave-hotas) `v0.1.5` | A flight stick and twin throttle, read from the browser | [Open](https://lewismoten.github.io/avioweave-hotas/) |
+| [AvioWeave Flight Instrument Panel](https://github.com/avioweave/instrument-panel) | A USB cockpit gauge screen driven from the browser | [Open](https://avioweave.github.io/instrument-panel/) |
+| [AvioWeave Multi Panel](https://github.com/avioweave/multi-panel) | A USB autopilot panel read and lit from the browser | [Open](https://avioweave.github.io/multi-panel/) |
+| [AvioWeave Radio Panel](https://github.com/avioweave/radio-panel) | A USB radio panel read and lit from the browser | [Open](https://avioweave.github.io/radio-panel/) |
+| [AvioWeave Switch Panel](https://github.com/avioweave/switch-panel) `v0.2.1` | A USB switch panel read and lit from the browser | [Open](https://avioweave.github.io/switch-panel/) |
+| [AvioWeave Throttle Quadrant](https://github.com/avioweave/throttle-quadrant) | A USB throttle quadrant read and lit from the browser | [Open](https://avioweave.github.io/throttle-quadrant/) |
+| [AvioWeave Power Levers](https://github.com/avioweave/power-levers) `v0.4.1` | A USB engine lever box read from the browser | [Open](https://avioweave.github.io/power-levers/) |
+| [AvioWeave Knob](https://github.com/avioweave/knob) `v0.2.1` | Two stacked USB knobs and a button, read from the browser | [Open](https://avioweave.github.io/knob/) |
+| [AvioWeave Yoke](https://github.com/avioweave/yoke) `v0.1.3` | A USB flight yoke with switches and a key, read from the browser | [Open](https://avioweave.github.io/yoke/) |
+| [AvioWeave Rudder Pedals](https://github.com/avioweave/rudder-pedals) `v0.1.2` | USB rudder pedals with toe brakes, read from the browser | [Open](https://avioweave.github.io/rudder-pedals/) |
+| [AvioWeave HOTAS](https://github.com/avioweave/hotas) `v0.1.5` | A flight stick and twin throttle, read from the browser | [Open](https://avioweave.github.io/hotas/) |
 
 ### Radio and audio
 
@@ -69,7 +69,7 @@ Sound for a browser sim.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Radio Chatter](https://github.com/lewismoten/avioweave-radio-chatter) `v0.1.1` | Believable radio traffic for a small airport in a browser sim | [Open](https://lewismoten.github.io/avioweave-radio-chatter/) |
+| [AvioWeave Radio Chatter](https://github.com/avioweave/radio-chatter) `v0.1.1` | Believable radio traffic for a small airport in a browser sim | [Open](https://avioweave.github.io/radio-chatter/) |
 
 ### Learning
 
@@ -77,7 +77,7 @@ Free study for student pilots.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Ground School](https://github.com/lewismoten/avioweave-ground-school) `v0.49.2` | Free browser study for student pilots, one course at a time | [Open](https://lewismoten.github.io/avioweave-ground-school/) |
+| [AvioWeave Ground School](https://github.com/avioweave/ground-school) `v0.49.2` | Free browser study for student pilots, one course at a time | [Open](https://avioweave.github.io/ground-school/) |
 
 ### Tools
 
@@ -85,35 +85,39 @@ Helpers for adding new hardware to the family.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave USB Tester](https://github.com/lewismoten/avioweave-usb-tester) | A web page for finding out what an unknown USB device says | [Open](https://lewismoten.github.io/avioweave-usb-tester/) |
+| [AvioWeave USB Tester](https://github.com/avioweave/usb-tester) | A web page for finding out what an unknown USB device says | [Open](https://avioweave.github.io/usb-tester/) |
 <!-- repos:end -->
 
 ## How the pieces fit together
 
-- [AvioWeave Sim](https://github.com/lewismoten/avioweave-sim) vendors the Flight Instrument Panel and Multi Panel
-  libraries to drive USB cockpit panels, and draws its ground with material maps from
-  [AvioWeave Terrain](https://github.com/lewismoten/avioweave-terrain).
-- [AvioWeave Ground School](https://github.com/lewismoten/avioweave-ground-school) uses the
-  [Cockpit](https://github.com/lewismoten/avioweave-cockpit) instruments, the
-  [Hangar](https://github.com/lewismoten/avioweave-hangar) aircraft and the
-  [People](https://github.com/lewismoten/avioweave-people) characters.
-- [AvioWeave Cockpit Designer](https://github.com/lewismoten/avioweave-cockpit-designer) lays out Cockpit
-  instruments on a panel and exports it for a laser cutter.
-- [AvioWeave Hangar](https://github.com/lewismoten/avioweave-hangar) paints its models with the
-  [Liveries](https://github.com/lewismoten/avioweave-liveries) skin format and seats People in them.
+- [AvioWeave Sim](https://github.com/avioweave/sim) vendors the Flight Instrument Panel and Multi Panel libraries to
+  drive USB cockpit panels, and draws its ground with material maps from
+  [AvioWeave Terrain](https://github.com/avioweave/terrain).
+- [AvioWeave Ground School](https://github.com/avioweave/ground-school) uses the
+  [Cockpit](https://github.com/avioweave/cockpit) instruments, the [Hangar](https://github.com/avioweave/hangar)
+  aircraft and the [People](https://github.com/avioweave/people) characters.
+- [AvioWeave Cockpit Designer](https://github.com/avioweave/cockpit-designer) lays out Cockpit instruments on a panel
+  and exports it for a laser cutter.
+- [AvioWeave Hangar](https://github.com/avioweave/hangar) paints its models with the
+  [Liveries](https://github.com/avioweave/liveries) skin format and seats People in them.
 - The hardware libraries are independent of each other: each reads one device and hands your page plain values and
-  events. [AvioWeave USB Tester](https://github.com/lewismoten/avioweave-usb-tester) is where a new device starts.
+  events. [AvioWeave USB Tester](https://github.com/avioweave/usb-tester) is where a new device starts.
 
-## Adding a repository to this page
+## Adding a repository
+
+Create it in the avioweave organization with a short name (no `avioweave-` prefix), then:
 
 ```sh
 python3 scripts/update.py
 ```
 
-It re-reads every public `avioweave-*` repository with the GitHub CLI (`gh`, signed in), refreshes descriptions,
-demo links, versions and thumbnails (from each repository's social preview), and regenerates this README's tables
-and `index.html` from `repos.json`. A new repository lands in a "New" group; set its `group`, `blurb` and `alt` in
-`repos.json` and run the script again (`--offline` skips GitHub). The site is GitHub Pages from the `main` branch.
+It re-reads every public repository in the organization with the GitHub CLI (`gh`, signed in), refreshes
+descriptions, demo links, versions and thumbnails (from each repository's social preview), and regenerates this
+README's tables, `index.html`, and the organization front page (`../.github/profile/README.md`, when the
+[avioweave/.github](https://github.com/avioweave/.github) repository is checked out next to this one) from
+`repos.json`. A new repository lands in a "New" group; set its `group`, `blurb` and `alt` in `repos.json` and run the
+script again (`--offline` skips GitHub). `python3 scripts/preview.py` (needs Pillow) remakes the social preview
+collage. The site is GitHub Pages from the `main` branch.
 
 ## Contributing
 
@@ -123,4 +127,4 @@ real device and what has not.
 
 ## License
 
-[MIT](LICENSE) for this hub. Each AvioWeave repository carries its own MIT license.
+[MIT](LICENSE) for this site. Each AvioWeave repository carries its own MIT license.
