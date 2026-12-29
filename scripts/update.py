@@ -33,6 +33,8 @@ DATA = os.path.join(ROOT, 'repos.json')
 HUB_URL = 'https://avioweave.github.io/'
 PROFILE = os.path.join(os.path.dirname(ROOT), '.github', 'profile', 'README.md')
 THUMB = (400, 200)
+PREVIEW_ALT = ('AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley '
+               'at sunset, beside a yoke, a headset and a chart.')
 NEW_GROUP = {'id': 'new', 'title': 'New', 'blurb': 'Recently published, not sorted into a group yet.'}
 
 
@@ -234,11 +236,19 @@ def write_index(data):
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{HUB_URL}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="AvioWeave">
+<meta property="og:title" content="AvioWeave: open-source flight simulation in your browser">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{HUB_URL}">
-<meta property="og:image" content="{HUB_URL}img/social-preview-640.jpg">
+<meta property="og:site_name" content="AvioWeave">
+<meta property="og:image" content="{HUB_URL}brand/social-preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="{e(PREVIEW_ALT)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AvioWeave">
+<meta name="twitter:description" content="{e(desc)}">
+<meta name="twitter:image" content="{HUB_URL}brand/social-preview.jpg">
+<meta name="twitter:image:alt" content="{e(PREVIEW_ALT)}">
 <link rel="icon" href="brand/favicon.ico" sizes="any">
 <link rel="icon" href="brand/avioweave-icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">

@@ -17,6 +17,8 @@ Canonical URLs: `https://avioweave.github.io/brand/<file>`. Demos keep their own
 | `icon-192.png`, `icon-512.png` | Web app manifest icons |
 | `avioweave-topo-512.jpg` | Topographic-line variant (profile and hero image) |
 | `avioweave-bold-512-original.png` | The original artwork the SVGs were traced from |
+| `social-preview.jpg` | Organization and landing page social preview, 1280 x 640 (og:image, twitter:image) |
+| `social-preview-640.jpg` | Same at 640 x 320 for README banners |
 
 Colors: navy `#000922`, white `#fcfbfb`, blue `#0589f6`, cyan `#00f7fd`.
 

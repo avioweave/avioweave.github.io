@@ -1,6 +1,6 @@
 # <a href="https://avioweave.github.io/"><img src="brand/avioweave-icon-rounded.svg" width="32" height="32" alt="AvioWeave icon"></a> AvioWeave
 
-![AvioWeave: browser flight simulation, one small library at a time. A grid of the family's project previews.](img/social-preview-640.jpg)
+[![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](brand/social-preview-640.jpg)](https://avioweave.github.io/)
 
 The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
 <!-- count -->20<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
@@ -116,8 +116,7 @@ descriptions, demo links, versions and thumbnails (from each repository's social
 README's tables, `index.html`, and the organization front page (`../.github/profile/README.md`, when the
 [avioweave/.github](https://github.com/avioweave/.github) repository is checked out next to this one) from
 `repos.json`. A new repository lands in a "New" group; set its `group`, `blurb` and `alt` in `repos.json` and run the
-script again (`--offline` skips GitHub). `python3 scripts/preview.py` (needs Pillow) remakes the social preview
-collage. The site is GitHub Pages from the `main` branch.
+script again (`--offline` skips GitHub). The site is GitHub Pages from the `main` branch.
 
 ## Contributing
 
