@@ -87,7 +87,7 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "",
-      "version": "v0.3.0",
+      "version": "v0.4.0",
       "imageSource": "https://repository-images.githubusercontent.com/1516951839/55591104-bb3c-4e12-81cf-2c74d44d8654",
       "image": "img/terrain.jpg"
     },
@@ -210,6 +210,28 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "https://avioweave.github.io/materials/",
+      "version": "v0.1.0",
+      "image": ""
+    },
+    {
+      "name": "surfaces",
+      "group": "sim-and-world",
+      "title": "AvioWeave Surfaces",
+      "blurb": "Procedural three.js ground: grass, fields, rocks and boulders, soil, forest floor, sand, river rocks, snow, through the seasons",
+      "alt": "",
+      "url": "https://github.com/avioweave/surfaces",
+      "description": "Procedural, tileable natural ground materials for three.js: grass, fields, meadows with rocks and boulders, soil, mud, forest floor, sand, river rocks, gravel, scree, marsh, snow. AvioWeave family.",
+      "topics": [
+        "avioweave",
+        "flight-simulator",
+        "pbr",
+        "procedural",
+        "terrain",
+        "threejs"
+      ],
+      "pushed": "2026-12-29",
+      "archived": false,
+      "demo": "https://avioweave.github.io/surfaces/",
       "version": "v0.1.0",
       "image": ""
     },
