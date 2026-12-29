@@ -39,11 +39,6 @@
       "id": "brand",
       "title": "Brand",
       "blurb": "The AvioWeave icon, logos, colors and type, with guidelines for using them."
-    },
-    {
-      "id": "new",
-      "title": "New",
-      "blurb": "Recently published, not sorted into a group yet."
     }
   ],
   "repos": [
