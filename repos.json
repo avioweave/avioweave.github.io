@@ -67,7 +67,7 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "https://avioweave.github.io/sim/",
-      "version": "v0.2.5",
+      "version": "v0.3.0",
       "imageSource": "https://repository-images.githubusercontent.com/1516254217/88ff6c91-74fa-496b-95a7-f7de513e0398",
       "image": "img/sim.jpg"
     },
@@ -241,6 +241,29 @@
       "version": "v0.1.0",
       "image": "img/surfaces.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517191886/c69782ba-e2a0-43e4-96bb-4aff065eb94b"
+    },
+    {
+      "name": "plants",
+      "group": "sim-and-world",
+      "title": "AvioWeave Plants",
+      "blurb": "Procedural three.js wildflowers, weeds, ferns, grasses and vines: 41 species through the year by date and zone, wind, distance tiers",
+      "alt": "",
+      "url": "https://github.com/avioweave/plants",
+      "description": "Procedural three.js wildflowers, weeds, ferns, grasses and vines: 41 species through a full year by date and zone, wind, distance tiers and location seeds. Part of AvioWeave.",
+      "topics": [
+        "avioweave",
+        "flight-simulator",
+        "phenology",
+        "plants",
+        "procedural",
+        "threejs",
+        "wildflowers"
+      ],
+      "pushed": "2026-12-29",
+      "archived": false,
+      "demo": "https://avioweave.github.io/plants/",
+      "version": "v0.1.0",
+      "image": ""
     },
     {
       "name": "cockpit",

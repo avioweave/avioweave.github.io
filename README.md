@@ -3,7 +3,7 @@
 [![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](brand/social-preview-640.jpg)](https://avioweave.github.io/)
 
 The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
-<!-- count -->27<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
+<!-- count -->28<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
 Each one lives in its own repository in the [avioweave organization](https://github.com/avioweave) with its own README,
 demo and MIT license, so you can take a single piece (say, the yoke reader or the flight instruments) without the rest.
 
@@ -31,7 +31,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.2.5` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
+| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.3.0` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
 | [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.6.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
 | [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
@@ -39,6 +39,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 | [AvioWeave Trees](https://github.com/avioweave/trees) `v0.2.0` | Procedural three.js trees: 43 species (palms too) through every season, light through the leaves, wind up to hurricanes, levels of detail and a forest renderer | [Open](https://avioweave.github.io/trees/) |
 | [AvioWeave Materials](https://github.com/avioweave/materials) `v0.1.1` | Shared three.js materials and shader chunks, with a catalog to copy from | [Open](https://avioweave.github.io/materials/) |
 | [AvioWeave Surfaces](https://github.com/avioweave/surfaces) `v0.1.0` | Procedural three.js ground: grass, fields, rocks and boulders, soil, forest floor, sand, river rocks, snow, through the seasons | [Open](https://avioweave.github.io/surfaces/) |
+| [AvioWeave Plants](https://github.com/avioweave/plants) `v0.1.0` | Procedural three.js wildflowers, weeds, ferns, grasses and vines: 41 species through the year by date and zone, wind, distance tiers | [Open](https://avioweave.github.io/plants/) |
 
 ### Cockpit and instruments
 
