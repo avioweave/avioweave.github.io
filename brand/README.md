@@ -1,7 +1,12 @@
 # AvioWeave brand icons
 
-Icon artwork by Lewis Moten (2026). The SVGs were traced from `avioweave-bold-512-original.png`. MIT licensed, like
-the rest of this repository: use them to link back to AvioWeave from demos, docs and forks.
+Icon artwork by Lewis Moten (2026). The SVGs were traced from `avioweave-bold-512-original.png`.
+
+**Not MIT.** AvioWeave name, icons, logos and social preview images are © Lewis Moten; see
+[TRADEMARKS](https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md). Every file in this folder, including `social-preview.jpg`, follows
+those terms, not the MIT license that covers this repository's code. You may use them unchanged to refer to
+AvioWeave: link back to it from demos, docs and forks, and keep the favicons in a fork or copy of a demo. Ask
+before changing them or using them for your own project.
 
 Canonical URLs: `https://avioweave.github.io/brand/<file>`. Demos keep their own copies of `favicon.ico`,
 `favicon-32.png`, `apple-touch-icon.png` and `avioweave-icon-rounded.svg` so they work offline and in forks.

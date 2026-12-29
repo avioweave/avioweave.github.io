@@ -297,7 +297,7 @@ footer{{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px soli
 {chr(10).join(sections)}
 </main>
 <footer class="wrap">
-<p>Made by <a href="https://github.lewismoten.com/">Lewis Moten</a>. Each repository has its own MIT license and README. This page is generated from <a href="https://github.com/{owner}/avioweave.github.io/blob/main/repos.json">repos.json</a>.</p>
+<p>Made by <a href="https://github.lewismoten.com/">Lewis Moten</a>. Each repository has its own MIT license and README. AvioWeave name, icons, logos and social preview images are © Lewis Moten; see <a href="https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md">TRADEMARKS</a>. This page is generated from <a href="https://github.com/{owner}/avioweave.github.io/blob/main/repos.json">repos.json</a>.</p>
 </footer>
 </body>
 </html>

@@ -96,7 +96,7 @@ The AvioWeave icon, logos, colors and type, with guidelines for using them.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.1.0` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
+| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.1.1` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
 <!-- repos:end -->
 
 ## How the pieces fit together
@@ -137,4 +137,9 @@ real device and what has not.
 
 ## License
 
-[MIT](LICENSE) for this site, including the icons in [brand/](brand/) (artwork by Lewis Moten). Each AvioWeave repository carries its own MIT license.
+[MIT](LICENSE) for this site's code. Each AvioWeave repository carries its own MIT license for its code.
+
+AvioWeave name, icons, logos and social preview images are © Lewis Moten; see
+[TRADEMARKS](https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md). That covers the icons in [brand/](brand/) (see
+[brand/README.md](brand/README.md)), the previews in `img/` and each repository's `docs/social-preview*.jpg`:
+use them unchanged to refer to AvioWeave.
