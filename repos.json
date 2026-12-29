@@ -195,10 +195,10 @@
       "name": "trees",
       "group": "sim-and-world",
       "title": "AvioWeave Trees",
-      "blurb": "Procedural three.js trees: 43 species (palms too) through every season, light through the leaves, wind up to hurricanes, levels of detail and a forest renderer",
+      "blurb": "Procedural three.js trees: 43 species (palms too), light through the leaves, wind up to hurricanes, blossoms, seeds, nuts and cones through the year, levels of detail and a forest renderer",
       "alt": "",
       "url": "https://github.com/avioweave/trees",
-      "description": "AvioWeave Trees: procedural three.js trees. 43 eastern and southern US species (palms too), sunlight through the leaves, wind from calm to hurricane, every season, near/mid/far LODs with baked impostors, an instanced forest. Part of the AvioWeave family.",
+      "description": "AvioWeave Trees: procedural three.js trees. 43 eastern and southern US species (palms too), sunlight through leaves, wind up to hurricanes, blossoms, seeds, nuts and cones through the year with leaf litter, LODs with impostors, an instanced forest. Part of the AvioWeave family.",
       "topics": [
         "avioweave",
         "flight-simulator",
@@ -214,7 +214,7 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "https://avioweave.github.io/trees/",
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "image": "img/trees.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517117030/fa92f606-ce4b-4111-b1d8-a7af9cc44165"
     },
