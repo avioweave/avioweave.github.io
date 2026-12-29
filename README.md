@@ -31,7 +31,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.3.1` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
+| [AvioWeave Sim](https://github.com/avioweave/sim) `v0.3.2` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
 | [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.7.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
 | [AvioWeave Maps](https://github.com/avioweave/maps) `v0.1.3` | World-wide ground material cells (grass, forest, fields, pavement, water) by coordinates; the sim's ground comes from them | [Open](https://avioweave.github.io/maps/) |
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
