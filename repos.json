@@ -39,6 +39,11 @@
       "id": "brand",
       "title": "Brand",
       "blurb": "The AvioWeave icon, logos, colors and type, with guidelines for using them."
+    },
+    {
+      "id": "new",
+      "title": "New",
+      "blurb": "Recently published, not sorted into a group yet."
     }
   ],
   "repos": [
@@ -87,7 +92,7 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "",
-      "version": "v0.4.0",
+      "version": "v0.5.0",
       "imageSource": "https://repository-images.githubusercontent.com/1516951839/55591104-bb3c-4e12-81cf-2c74d44d8654",
       "image": "img/terrain.jpg"
     },
@@ -168,10 +173,10 @@
       "name": "trees",
       "group": "sim-and-world",
       "title": "AvioWeave Trees",
-      "blurb": "Procedural three.js trees: 33 species through every season, with levels of detail and a forest renderer",
+      "blurb": "Procedural three.js trees: 43 species (palms too) through every season, light through the leaves, wind up to hurricanes, levels of detail and a forest renderer",
       "alt": "",
       "url": "https://github.com/avioweave/trees",
-      "description": "AvioWeave Trees: procedural three.js trees. 33 eastern US species with real branches, every season (flowers, fall color, bare twigs, snow), near/mid/far LODs with baked impostors, an instanced forest and holiday lights. Part of the AvioWeave family.",
+      "description": "AvioWeave Trees: procedural three.js trees. 43 eastern and southern US species (palms too), sunlight through the leaves, wind from calm to hurricane, every season, near/mid/far LODs with baked impostors, an instanced forest. Part of the AvioWeave family.",
       "topics": [
         "avioweave",
         "flight-simulator",
@@ -187,7 +192,7 @@
       "pushed": "2026-12-29",
       "archived": false,
       "demo": "https://avioweave.github.io/trees/",
-      "version": "v0.1.1",
+      "version": "v0.2.0",
       "image": "img/trees.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517117030/fa92f606-ce4b-4111-b1d8-a7af9cc44165"
     },
@@ -211,7 +216,8 @@
       "archived": false,
       "demo": "https://avioweave.github.io/materials/",
       "version": "v0.1.0",
-      "image": ""
+      "image": "img/materials.jpg",
+      "imageSource": "https://repository-images.githubusercontent.com/1517183125/761dcd1a-47f4-4b5c-aef3-f7701c23a979"
     },
     {
       "name": "surfaces",
@@ -233,7 +239,8 @@
       "archived": false,
       "demo": "https://avioweave.github.io/surfaces/",
       "version": "v0.1.0",
-      "image": ""
+      "image": "img/surfaces.jpg",
+      "imageSource": "https://repository-images.githubusercontent.com/1517191886/c69782ba-e2a0-43e4-96bb-4aff065eb94b"
     },
     {
       "name": "cockpit",
@@ -573,6 +580,28 @@
       "image": "img/usb-tester.jpg"
     },
     {
+      "name": "trace",
+      "group": "tools",
+      "title": "AvioWeave Trace",
+      "blurb": "Draw tracks, roads, crossings and bridges over public aerial imagery and export GeoJSON for review",
+      "alt": "",
+      "url": "https://github.com/avioweave/trace",
+      "description": "Trace tracks, roads, crossings, bridges and junctions over public-domain aerial imagery; export GeoJSON. Everything stays in your browser.",
+      "topics": [
+        "aerial-imagery",
+        "avioweave",
+        "geojson",
+        "maplibre",
+        "railroad",
+        "tracing"
+      ],
+      "pushed": "2026-12-29",
+      "archived": false,
+      "demo": "https://avioweave.github.io/trace/",
+      "version": "v0.1.0",
+      "image": ""
+    },
+    {
       "name": "brand-kit",
       "group": "brand",
       "title": "AvioWeave Brand Kit",
@@ -591,7 +620,23 @@
       "archived": false,
       "demo": "https://avioweave.github.io/brand-kit/",
       "version": "v0.1.1",
-      "image": "img/brand-kit.jpg"
+      "image": "img/brand-kit.jpg",
+      "imageSource": "https://repository-images.githubusercontent.com/1517161867/1ca3e155-1640-461b-b1e3-854cba42ea45"
+    },
+    {
+      "name": "railroad",
+      "group": "new",
+      "title": "AvioWeave Railroad",
+      "blurb": "Procedural three.js railroad models: track with active/light/disused wear, turnouts, signals, crossing gates, trestles, depots and rolling stock. Part of AvioWeave.",
+      "alt": "",
+      "url": "https://github.com/avioweave/railroad",
+      "description": "Procedural three.js railroad models: track with active/light/disused wear, turnouts, signals, crossing gates, trestles, depots and rolling stock. Part of AvioWeave.",
+      "topics": [],
+      "pushed": "2026-12-29",
+      "archived": false,
+      "demo": "https://avioweave.github.io/railroad/",
+      "version": "",
+      "image": ""
     }
   ]
 }
