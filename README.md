@@ -32,7 +32,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave Sim](https://github.com/avioweave/sim) `v0.3.0` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
-| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.6.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
+| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.7.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
 | [AvioWeave Maps](https://github.com/avioweave/maps) `v0.1.3` | World-wide ground material cells (grass, forest, fields, pavement, water) by coordinates; the sim's ground comes from them | [Open](https://avioweave.github.io/maps/) |
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
 | [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
@@ -99,7 +99,7 @@ The AvioWeave icon, logos, colors and type, with guidelines for using them.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.1.1` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
+| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.2.0` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
 
 ### New
 
