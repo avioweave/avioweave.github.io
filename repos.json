@@ -8,7 +8,7 @@
     {
       "id": "sim-and-world",
       "title": "Sim and world",
-      "blurb": "The sim itself and the pieces that build its world: terrain, aircraft, paint and people."
+      "blurb": "The sim itself and the pieces that build its world: terrain, trees, aircraft, paint and people."
     },
     {
       "id": "cockpit",
@@ -158,6 +158,32 @@
       "version": "v0.3.0",
       "imageSource": "https://repository-images.githubusercontent.com/1515933077/2de27f52-4f42-4d9c-80d1-0fcf82485675",
       "image": "img/people.jpg"
+    },
+    {
+      "name": "trees",
+      "group": "sim-and-world",
+      "title": "AvioWeave Trees",
+      "blurb": "Procedural three.js trees: 33 species through every season, with levels of detail and a forest renderer",
+      "alt": "",
+      "url": "https://github.com/avioweave/trees",
+      "description": "AvioWeave Trees: procedural three.js trees. 33 eastern US species with real branches, every season (flowers, fall color, bare twigs, snow), near/mid/far LODs with baked impostors, an instanced forest and holiday lights. Part of the AvioWeave family.",
+      "topics": [
+        "avioweave",
+        "flight-simulator",
+        "forest",
+        "impostors",
+        "level-of-detail",
+        "phenology",
+        "procedural-generation",
+        "threejs",
+        "trees",
+        "webgl"
+      ],
+      "pushed": "2026-12-29",
+      "archived": false,
+      "demo": "https://avioweave.github.io/trees/",
+      "version": "v0.1.0",
+      "image": ""
     },
     {
       "name": "cockpit",
