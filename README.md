@@ -3,7 +3,7 @@
 [![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](brand/social-preview-640.jpg)](https://avioweave.github.io/)
 
 The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
-<!-- count -->28<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
+<!-- count -->29<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
 Each one lives in its own repository in the [avioweave organization](https://github.com/avioweave) with its own README,
 demo and MIT license, so you can take a single piece (say, the yoke reader or the flight instruments) without the rest.
 
@@ -50,7 +50,7 @@ Flight instruments drawn in the browser, and a designer for building a real pane
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave Cockpit](https://github.com/avioweave/cockpit) `v0.4.0` | A dashboard of flight instruments drawn in the browser | [Open](https://avioweave.github.io/cockpit/) |
-| [AvioWeave Cockpit Designer](https://github.com/avioweave/cockpit-designer) `v0.4.1` | Drag-and-drop dashboards with a laser-cut panel export | [Open](https://avioweave.github.io/cockpit-designer/) |
+| [AvioWeave Cockpit Designer](https://github.com/avioweave/cockpit-designer) `v0.4.2` | Drag-and-drop dashboards with a laser-cut panel export | [Open](https://avioweave.github.io/cockpit-designer/) |
 
 ### Hardware controllers
 
@@ -68,6 +68,7 @@ Small libraries that read (and light) real USB flight hardware straight from a w
 | [AvioWeave Yoke](https://github.com/avioweave/yoke) `v0.1.3` | A USB flight yoke with switches and a key, read from the browser | [Open](https://avioweave.github.io/yoke/) |
 | [AvioWeave Rudder Pedals](https://github.com/avioweave/rudder-pedals) `v0.1.2` | USB rudder pedals with toe brakes, read from the browser | [Open](https://avioweave.github.io/rudder-pedals/) |
 | [AvioWeave HOTAS](https://github.com/avioweave/hotas) `v0.1.5` | A flight stick and twin throttle, read from the browser | [Open](https://avioweave.github.io/hotas/) |
+| [AvioWeave Controls](https://github.com/avioweave/controls) `v0.1.1` | Bindings and calibration for every USB flight device, game controller and the keyboard, per vehicle type | [Open](https://avioweave.github.io/controls/) |
 
 ### Radio and audio
 
@@ -100,7 +101,7 @@ The AvioWeave icon, logos, colors and type, with guidelines for using them.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.2.0` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
+| [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.2.1` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
 <!-- repos:end -->
 
 ## How the pieces fit together
