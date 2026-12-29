@@ -1,4 +1,4 @@
-# AvioWeave
+# <a href="https://avioweave.github.io/"><img src="brand/avioweave-icon-rounded.svg" width="32" height="32" alt="AvioWeave icon"></a> AvioWeave
 
 ![AvioWeave: browser flight simulation, one small library at a time. A grid of the family's project previews.](img/social-preview-640.jpg)
 
@@ -127,4 +127,4 @@ real device and what has not.
 
 ## License
 
-[MIT](LICENSE) for this site. Each AvioWeave repository carries its own MIT license.
+[MIT](LICENSE) for this site, including the icons in [brand/](brand/) (artwork by Lewis Moten). Each AvioWeave repository carries its own MIT license.

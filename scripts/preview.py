@@ -32,10 +32,16 @@ def main():
     while TOP + rows * (ch + PAD) + PAD > H:  # shrink to fit when the family grows
         cw -= 10
         ch = cw // 2
-    im = Image.new('RGB', (W, H), (15, 19, 24))
+    im = Image.new('RGB', (W, H), (0, 9, 34))
     d = ImageDraw.Draw(im)
-    d.text((40, 28), 'AvioWeave', font=font(72), fill=(232, 236, 242))
-    d.text((44, 112), f'{len(thumbs)} small open-source pieces for flight simulation in the browser',
+    icon = os.path.join(ROOT, 'brand', 'icon-192.png')
+    tx = 40
+    if os.path.exists(icon):
+        with Image.open(icon) as ic:
+            im.paste(ic.convert('RGB').resize((112, 112), Image.LANCZOS), (40, 22))
+        tx = 172
+    d.text((tx, 28), 'AvioWeave', font=font(72), fill=(232, 236, 242))
+    d.text((tx + 4, 112), f'{len(thumbs)} small open-source pieces for flight simulation in the browser',
            font=font(26), fill=(154, 166, 182))
     x0 = (W - (cols * cw + (cols - 1) * PAD)) // 2
     for i, t in enumerate(thumbs):

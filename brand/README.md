@@ -1,0 +1,27 @@
+# AvioWeave brand icons
+
+Icon artwork by Lewis Moten (2026). The SVGs were traced from `avioweave-bold-512-original.png`. MIT licensed, like
+the rest of this repository: use them to link back to AvioWeave from demos, docs and forks.
+
+Canonical URLs: `https://avioweave.github.io/brand/<file>`. Demos keep their own copies of `favicon.ico`,
+`favicon-32.png`, `apple-touch-icon.png` and `avioweave-icon-rounded.svg` so they work offline and in forks.
+
+| File | Use |
+|---|---|
+| `avioweave-icon.svg` | Square icon with navy background (favicons, cards) |
+| `avioweave-icon-rounded.svg` | Same with rounded corners (UI headers, README badges) |
+| `avioweave-mark.svg`, `avioweave-mark-512.png` | Plane and ribbons only, transparent (on dark backgrounds) |
+| `favicon.ico` | 16, 32, 48 and 64 px |
+| `favicon-16.png`, `favicon-32.png` | PNG favicons |
+| `apple-touch-icon.png` | 180 px |
+| `icon-192.png`, `icon-512.png` | Web app manifest icons |
+| `avioweave-topo-512.jpg` | Topographic-line variant (profile and hero image) |
+| `avioweave-bold-512-original.png` | The original artwork the SVGs were traced from |
+
+Colors: navy `#000922`, white `#fcfbfb`, blue `#0589f6`, cyan `#00f7fd`.
+
+README badge:
+
+```html
+<a href="https://avioweave.github.io/"><img src="https://avioweave.github.io/brand/avioweave-icon-rounded.svg" width="32" height="32" alt="AvioWeave"></a>
+```

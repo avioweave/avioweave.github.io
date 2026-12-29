@@ -239,6 +239,11 @@ def write_index(data):
 <meta property="og:url" content="{HUB_URL}">
 <meta property="og:image" content="{HUB_URL}img/social-preview-640.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="brand/favicon.ico" sizes="any">
+<link rel="icon" href="brand/avioweave-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#000922">
 <style>
 :root{{--bg:#f7f8fa;--fg:#14181f;--mut:#566070;--card:#fff;--line:#dde2ea;--acc:#0b5fbf;color-scheme:light dark}}
 @media (prefers-color-scheme:dark){{:root{{--bg:#0f1318;--fg:#e8ecf2;--mut:#9aa6b6;--card:#171c23;--line:#2a323d;--acc:#7cb6ff}}}}
@@ -247,7 +252,8 @@ body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-app
 a{{color:var(--acc)}}
 .wrap{{max-width:1180px;margin:0 auto;padding:0 20px}}
 header{{padding:40px 0 8px}}
-h1{{font-size:2.2rem;margin:0 0 6px;letter-spacing:-.01em}}
+h1{{font-size:2.2rem;margin:0 0 6px;letter-spacing:-.01em;display:flex;align-items:center;gap:14px}}
+h1 img{{width:56px;height:56px;border-radius:12px}}
 .lede{{font-size:1.1rem;max-width:62ch;margin:0 0 12px}}
 .cta a{{display:inline-block;margin:4px 8px 4px 0;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);text-decoration:none}}
 nav.groups{{display:flex;flex-wrap:wrap;gap:6px 14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem}}
@@ -272,7 +278,7 @@ footer{{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px soli
 </head>
 <body>
 <header class="wrap">
-<h1>AvioWeave</h1>
+<h1><img src="brand/avioweave-icon-rounded.svg" alt="" width="56" height="56">AvioWeave</h1>
 <p class="lede">A family of <!-- count -->{count}<!-- /count --> small, reusable, open-source pieces for flight simulation in the browser. Real USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school. Plain JavaScript, no drivers, no desktop software. Take one piece or all of them.</p>
 <p class="cta"><a href="https://avioweave.github.io/sim/">Try the sim</a><a href="https://github.com/{owner}">AvioWeave on GitHub</a></p>
 <nav class="groups" aria-label="Groups">{" ".join(nav)}</nav>
