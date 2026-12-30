@@ -113,29 +113,29 @@ Recently published, not sorted into a group yet.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Airwaves](https://github.com/avioweave/airwaves) | AvioWeave Airwaves (working name): in-sim music radio stations with phrase-splitting and DJ-interrupt tooling. |  |
+| [AvioWeave Airwaves](https://github.com/avioweave/airwaves) | AvioWeave Airwaves: in-sim music radio stations with phrase-splitting and DJ-interrupt tooling — vision stage, no code yet. |  |
 | [AvioWeave Apiaries](https://github.com/avioweave/apiaries) | Beekeeping for browser flight sims: hives, apiary layouts, and the tools and labeling used to harvest and sell honey. |  |
 | [AvioWeave Avioweave](https://github.com/avioweave/avioweave) | AvioWeave org roadmap and cross-repo issue tracker — the open-world sandbox initiative. |  |
-| [AvioWeave Boulders](https://github.com/avioweave/boulders) | AvioWeave Boulders (working codename): procedurally-generated boulder meshes, instanced across mountain slopes/elevation bands for natural rock cover. |  |
-| [AvioWeave Bounded Cache](https://github.com/avioweave/bounded-cache) | AvioWeave Bounded Cache (working name): zero-dependency bounded LRU caches, incl. coordinate-keyed variants. Ported from kognabo/cache-support. |  |
-| [AvioWeave Caverns](https://github.com/avioweave/caverns) | AvioWeave Caverns (working codename): procedural cave/cavern generation and gift-shop entryway for browser flight sims, grounded in Skyline Caverns and Luray Caverns. |  |
-| [AvioWeave Charts](https://github.com/avioweave/charts) | AvioWeave Charts (working name): framework-agnostic chart scale/tick/series/theme/transition/spectrum helpers, ported from Kognabo. |  |
-| [AvioWeave Foundation](https://github.com/avioweave/foundation) | AvioWeave Foundation (working codename): deterministic seeded hash, PRNG, noise, math, coordinate-wrapping and Voronoi primitives, ported from Kognabo. |  |
-| [AvioWeave Garden](https://github.com/avioweave/garden) | AvioWeave Garden: cultivated ornamentals and food crops for three.js, planted in beds/rows/borders — working codename, not yet confirmed. Part of the AvioWeave family. |  |
-| [AvioWeave Geomath](https://github.com/avioweave/geomath) | AvioWeave Geomath (working name): zero-dependency spherical geometry (angular distance, great-circle points, local tangent frames). Ported from kognabo/spherical-core. |  |
+| [AvioWeave Boulders](https://github.com/avioweave/boulders) | AvioWeave Boulders: procedurally-generated boulder meshes, instanced across mountain slopes/elevation bands for natural rock cover — vision stage, scaffold only so far. |  |
+| [AvioWeave Bounded Cache](https://github.com/avioweave/bounded-cache) | Zero-dependency bounded LRU caches, incl. coordinate-keyed variants, ported and tested from kognabo/cache-support. |  |
+| [AvioWeave Caverns](https://github.com/avioweave/caverns) | AvioWeave Caverns: procedural cave/cavern generation and gift-shop entryway for browser flight sims, grounded in Skyline Caverns and Luray Caverns — vision stage, no code yet. |  |
+| [AvioWeave Charts](https://github.com/avioweave/charts) | Framework-agnostic chart scale/tick/series/theme/transition/spectrum helpers, ported and tested from Kognabo. |  |
+| [AvioWeave Foundation](https://github.com/avioweave/foundation) | Deterministic seeded hash, PRNG, noise, math, coordinate-wrapping and Voronoi primitives, ported and tested from Kognabo — the shared base other AvioWeave repos are meant to build on. |  |
+| [AvioWeave Garden](https://github.com/avioweave/garden) | AvioWeave Garden: cultivated ornamentals and food crops for three.js, planted in beds/rows/borders — scaffold only, blocked on avioweave/plants' growth-stage engine. Part of the AvioWeave family. |  |
+| [AvioWeave Geomath](https://github.com/avioweave/geomath) | Zero-dependency spherical geometry (angular distance, great-circle points, local tangent frames), ported and tested from kognabo/spherical-core. |  |
 | [AvioWeave Menagerie](https://github.com/avioweave/menagerie) | Larger animals for browser flight sims: Smithsonian Conservation Biology Institute-style exotics and rural/farm livestock. |  |
-| [AvioWeave Midi Forge](https://github.com/avioweave/midi-forge) | AvioWeave MIDI Forge (working name): seed-driven procedural instrumentals for radio stations, ported from Kognabo. |  |
+| [AvioWeave Midi Forge](https://github.com/avioweave/midi-forge) | Seed-driven, genre-extensible procedural instrumentals for radio stations, ported from Kognabo's bworlds and tested (33 passing tests). Feeds Airwaves. |  |
 | [AvioWeave Midi Player](https://github.com/avioweave/midi-player) | A standalone, npm-packageable browser MIDI player: plays MIDI by pitch-shifting a small set of synthesized/recorded samples, no third-party soundbank. | [Open](https://avioweave.github.io/midi-player/) |
 | [AvioWeave Pets](https://github.com/avioweave/pets) | Domesticated companion and working animals for browser flight sims: cats and dogs by breed, humane society context, and K-9 units. |  |
 | [AvioWeave Shuttle](https://github.com/avioweave/shuttle) | AvioWeave Shuttle: a declared-intent object scripting language for sim/asset scripters. |  |
-| [AvioWeave Signs](https://github.com/avioweave/signs) | AvioWeave Signs (working name): a sign/billboard system for roads, airports, railroads and trails, built from field observations. |  |
-| [AvioWeave Skein](https://github.com/avioweave/skein) | AvioWeave Skein (working name): a browser IDE for Shuttle scripts, with syntax highlighting and easy git save. |  |
+| [AvioWeave Signs](https://github.com/avioweave/signs) | AvioWeave Signs: a sign/billboard system for roads, airports, railroads and trails — field observations are being catalogued, the geometry system itself isn't built yet. |  |
+| [AvioWeave Skein](https://github.com/avioweave/skein) | AvioWeave Skein: a browser IDE for Shuttle scripts, with syntax highlighting and easy git save — name under consideration, vision stage, no code yet. |  |
 | [AvioWeave Sound Forge](https://github.com/avioweave/sound-forge) | A browser sound-effects generator for AvioWeave, in the spirit of sfxr/bfxr but aimed at aviation and sim sounds. |  |
 | [AvioWeave Sounds](https://github.com/avioweave/sounds) | A sound effects library for AvioWeave: engines, warnings, cabin and ground crew voices, and vehicle detail audio. |  |
-| [AvioWeave Typeface](https://github.com/avioweave/typeface) | AvioWeave Typeface (working name): custom OCR-readable type family with real OpenType features, built to avoid third-party font licensing risk. Ported from Kognabo; concept-selection unresolved, see README. |  |
-| [AvioWeave Ui Controls](https://github.com/avioweave/ui-controls) | AvioWeave UI Controls (working name): browser-rendered game UI controls (action bars, radial menus, direction pads, HUD bars, minimap), ported from Kognabo. Distinct from avioweave/controls (physical hardware). |  |
-| [AvioWeave Wardrobe](https://github.com/avioweave/wardrobe) | AvioWeave Wardrobe (working name): clothing, accessories and hairstyles for AvioWeave People, exported as a JSON package. |  |
-| [AvioWeave Warp](https://github.com/avioweave/warp) | AvioWeave Warp (working name): a web mesh editor with shared-UV base meshes (sculpted-prim style) and a grouped-basic-prims mode. |  |
+| [AvioWeave Typeface](https://github.com/avioweave/typeface) | Custom OCR-readable type family with real OpenType features, built to avoid third-party font licensing risk; ported and tested from Kognabo, though which of four design concepts to finish is still an open question (see README). |  |
+| [AvioWeave Ui Controls](https://github.com/avioweave/ui-controls) | Browser-rendered game UI controls (action bars, radial menus, direction pads, HUD bars, minimap, 230+ exports), ported and tested from Kognabo. Distinct from avioweave/controls (physical hardware). |  |
+| [AvioWeave Wardrobe](https://github.com/avioweave/wardrobe) | AvioWeave Wardrobe: clothing, accessories and hairstyles for AvioWeave People, exported as a JSON package — name under consideration, vision stage, no code yet. |  |
+| [AvioWeave Warp](https://github.com/avioweave/warp) | AvioWeave Warp: a web mesh editor with shared-UV base meshes (sculpted-prim style) and a grouped-basic-prims mode — name under consideration, vision stage, no code yet. |  |
 | [AvioWeave Water](https://github.com/avioweave/water) | Rivers, lakes, ponds and the ocean for browser flight sims: currents, flooding, ice and drought. |  |
 | [AvioWeave Weather](https://github.com/avioweave/weather) | An in-world weather system: what you see, what you hear on the radio, and what it does to flight. |  |
 | [AvioWeave Wildlife](https://github.com/avioweave/wildlife) | Native small wildlife for browser flight sims: birds, fish, turtles, frogs, toads and similar species. |  |
