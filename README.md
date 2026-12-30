@@ -3,7 +3,7 @@
 [![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](brand/social-preview-640.jpg)](https://avioweave.github.io/)
 
 The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
-<!-- count -->30<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
+<!-- count -->57<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
 Each one lives in its own repository in the [avioweave organization](https://github.com/avioweave) with its own README,
 demo and MIT license, so you can take a single piece (say, the yoke reader or the flight instruments) without the rest.
 
@@ -37,11 +37,11 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
 | [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
 | [AvioWeave People](https://github.com/avioweave/people) `v0.3.0` | Rigged 3D characters for browser games and flight demos | [Open](https://avioweave.github.io/people/) |
-| [AvioWeave Trees](https://github.com/avioweave/trees) `v0.4.0` | Procedural three.js trees: 43 species (palms too), light through the leaves, wind up to hurricanes, blossoms, seeds, nuts and cones through the year, levels of detail and a forest renderer | [Open](https://avioweave.github.io/trees/) |
+| [AvioWeave Trees](https://github.com/avioweave/trees) `v0.4.0` | Procedural three.js trees: a growing species list (palms too), light through the leaves, wind up to hurricanes, blossoms, seeds, nuts and cones through the year, levels of detail and a forest renderer | [Open](https://avioweave.github.io/trees/) |
 | [AvioWeave Materials](https://github.com/avioweave/materials) `v0.1.1` | Shared three.js materials and shader chunks, with a catalog to copy from | [Open](https://avioweave.github.io/materials/) |
 | [AvioWeave Surfaces](https://github.com/avioweave/surfaces) `v0.1.0` | Procedural three.js ground: grass, fields, rocks and boulders, soil, forest floor, sand, river rocks, snow, through the seasons | [Open](https://avioweave.github.io/surfaces/) |
 | [AvioWeave Railroad](https://github.com/avioweave/railroad) `v0.1.0` | Procedural three.js railroad models: track that looks active, lightly used or disused, turnouts and yard ladders, signals, crossing gates, timber and steel trestles that follow a curve, depots and seeded rolling stock | [Open](https://avioweave.github.io/railroad/) |
-| [AvioWeave Plants](https://github.com/avioweave/plants) `v0.1.0` | Procedural three.js wildflowers, weeds, ferns, grasses and vines: 41 species through the year by date and zone, wind, distance tiers | [Open](https://avioweave.github.io/plants/) |
+| [AvioWeave Plants](https://github.com/avioweave/plants) `v0.1.0` | Procedural three.js wildflowers, weeds, ferns, grasses and vines: a growing species list through the year by date and zone, wind, distance tiers | [Open](https://avioweave.github.io/plants/) |
 | [AvioWeave Astronomy](https://github.com/avioweave/astronomy) `v0.1.0` | An accurate night sky for three.js: stars, Sun, Moon, planets, comets, Milky Way, constellations, eclipses, aurora, meteors, satellites, plus telescopes and observatories. | [Open](https://avioweave.github.io/astronomy/) |
 
 ### Cockpit and instruments
@@ -103,6 +103,40 @@ The AvioWeave icon, logos, colors and type, with guidelines for using them.
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave Brand Kit](https://github.com/avioweave/brand-kit) `v0.2.1` | The icon, logos, colors, type and backgrounds, with guidelines and downloads | [Open](https://avioweave.github.io/brand-kit/) |
+
+### New
+
+Recently published, not sorted into a group yet.
+
+| Repository | What it is | Live demo |
+| --- | --- | --- |
+| [AvioWeave Airwaves](https://github.com/avioweave/airwaves) | AvioWeave Airwaves (working name): in-sim music radio stations with phrase-splitting and DJ-interrupt tooling. |  |
+| [AvioWeave Apiaries](https://github.com/avioweave/apiaries) | Beekeeping for browser flight sims: hives, apiary layouts, and the tools and labeling used to harvest and sell honey. |  |
+| [AvioWeave Avioweave](https://github.com/avioweave/avioweave) | AvioWeave org roadmap and cross-repo issue tracker — the open-world sandbox initiative. |  |
+| [AvioWeave Boulders](https://github.com/avioweave/boulders) | AvioWeave Boulders (working codename): procedurally-generated boulder meshes, instanced across mountain slopes/elevation bands for natural rock cover. |  |
+| [AvioWeave Bounded Cache](https://github.com/avioweave/bounded-cache) | AvioWeave Bounded Cache (working name): zero-dependency bounded LRU caches, incl. coordinate-keyed variants. Ported from kognabo/cache-support. |  |
+| [AvioWeave Caverns](https://github.com/avioweave/caverns) | AvioWeave Caverns (working codename): procedural cave/cavern generation and gift-shop entryway for browser flight sims, grounded in Skyline Caverns and Luray Caverns. |  |
+| [AvioWeave Charts](https://github.com/avioweave/charts) | AvioWeave Charts (working name): framework-agnostic chart scale/tick/series/theme/transition/spectrum helpers, ported from Kognabo. |  |
+| [AvioWeave Foundation](https://github.com/avioweave/foundation) | AvioWeave Foundation (working codename): deterministic seeded hash, PRNG, noise, math, coordinate-wrapping and Voronoi primitives, ported from Kognabo. |  |
+| [AvioWeave Garden](https://github.com/avioweave/garden) | AvioWeave Garden: cultivated ornamentals and food crops for three.js, planted in beds/rows/borders — working codename, not yet confirmed. Part of the AvioWeave family. |  |
+| [AvioWeave Geomath](https://github.com/avioweave/geomath) | AvioWeave Geomath (working name): zero-dependency spherical geometry (angular distance, great-circle points, local tangent frames). Ported from kognabo/spherical-core. |  |
+| [AvioWeave Menagerie](https://github.com/avioweave/menagerie) | Larger animals for browser flight sims: Smithsonian Conservation Biology Institute-style exotics and rural/farm livestock. |  |
+| [AvioWeave Midi Forge](https://github.com/avioweave/midi-forge) | AvioWeave MIDI Forge (working name): seed-driven procedural instrumentals for radio stations, ported from Kognabo. |  |
+| [AvioWeave Midi Player](https://github.com/avioweave/midi-player) | A standalone, npm-packageable browser MIDI player: plays MIDI by pitch-shifting a small set of synthesized/recorded samples, no third-party soundbank. |  |
+| [AvioWeave Pets](https://github.com/avioweave/pets) | Domesticated companion and working animals for browser flight sims: cats and dogs by breed, humane society context, and K-9 units. |  |
+| [AvioWeave Shuttle](https://github.com/avioweave/shuttle) | AvioWeave Shuttle: a declared-intent object scripting language for sim/asset scripters. |  |
+| [AvioWeave Signs](https://github.com/avioweave/signs) | AvioWeave Signs (working name): a sign/billboard system for roads, airports, railroads and trails, built from field observations. |  |
+| [AvioWeave Skein](https://github.com/avioweave/skein) | AvioWeave Skein (working name): a browser IDE for Shuttle scripts, with syntax highlighting and easy git save. |  |
+| [AvioWeave Sound Forge](https://github.com/avioweave/sound-forge) | A browser sound-effects generator for AvioWeave, in the spirit of sfxr/bfxr but aimed at aviation and sim sounds. |  |
+| [AvioWeave Sounds](https://github.com/avioweave/sounds) | A sound effects library for AvioWeave: engines, warnings, cabin and ground crew voices, and vehicle detail audio. |  |
+| [AvioWeave Typeface](https://github.com/avioweave/typeface) | AvioWeave Typeface (working name): custom OCR-readable type family with real OpenType features, built to avoid third-party font licensing risk. Ported from Kognabo; concept-selection unresolved, see README. |  |
+| [AvioWeave Ui Controls](https://github.com/avioweave/ui-controls) | AvioWeave UI Controls (working name): browser-rendered game UI controls (action bars, radial menus, direction pads, HUD bars, minimap), ported from Kognabo. Distinct from avioweave/controls (physical hardware). |  |
+| [AvioWeave Wardrobe](https://github.com/avioweave/wardrobe) | AvioWeave Wardrobe (working name): clothing, accessories and hairstyles for AvioWeave People, exported as a JSON package. |  |
+| [AvioWeave Warp](https://github.com/avioweave/warp) | AvioWeave Warp (working name): a web mesh editor with shared-UV base meshes (sculpted-prim style) and a grouped-basic-prims mode. |  |
+| [AvioWeave Water](https://github.com/avioweave/water) | Rivers, lakes, ponds and the ocean for browser flight sims: currents, flooding, ice and drought. |  |
+| [AvioWeave Weather](https://github.com/avioweave/weather) | An in-world weather system: what you see, what you hear on the radio, and what it does to flight. |  |
+| [AvioWeave Wildlife](https://github.com/avioweave/wildlife) | Native small wildlife for browser flight sims: birds, fish, turtles, frogs, toads and similar species. |  |
+| [AvioWeave Wineries](https://github.com/avioweave/wineries) | Vineyards and wineries for browser flight sims: rows, trellising, the processing/labeling side of winemaking. |  |
 <!-- repos:end -->
 
 ## How the pieces fit together
