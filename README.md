@@ -1,5 +1,8 @@
 # <a href="https://avioweave.github.io/"><img src="brand/avioweave-icon-rounded.svg" width="32" height="32" alt="AvioWeave icon"></a> AvioWeave
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 [![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](brand/social-preview-640.jpg)](https://avioweave.github.io/)
 
 The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
