@@ -266,7 +266,10 @@ h1{{font-size:2.2rem;margin:0 0 6px;letter-spacing:-.01em;display:flex;align-ite
 h1 img{{width:56px;height:56px;border-radius:12px}}
 .lede{{font-size:1.1rem;max-width:62ch;margin:0 0 12px}}
 .cta a{{display:inline-block;margin:4px 8px 4px 0;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);text-decoration:none}}
-nav.groups{{display:flex;flex-wrap:wrap;gap:6px 14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem}}
+nav.groups{{display:flex;flex-wrap:wrap;gap:6px 14px;padding:12px 0;font-size:.95rem}}
+.search{{display:flex;align-items:center;gap:10px;padding:10px 0 16px;border-bottom:1px solid var(--line)}}
+.search input{{flex:0 1 320px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);font:inherit}}
+.qcount{{color:var(--mut);font-size:.9rem}}
 section{{padding:20px 0 8px;scroll-margin-top:8px}}
 h2{{font-size:1.4rem;margin:0 0 2px}}
 .gb{{color:var(--mut);margin:0 0 14px;max-width:75ch}}
@@ -292,10 +295,38 @@ footer{{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px soli
 <p class="lede">A family of <!-- count -->{count}<!-- /count --> small, reusable, open-source pieces for flight simulation in the browser. Real USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school. Plain JavaScript, no drivers, no desktop software. Take one piece or all of them.</p>
 <p class="cta"><a href="https://avioweave.github.io/sim/">Try the sim</a><a href="https://github.com/{owner}">AvioWeave on GitHub</a></p>
 <nav class="groups" aria-label="Groups">{" ".join(nav)}</nav>
+<p class="search"><label for="q" class="vh">Filter repositories</label><input type="search" id="q" placeholder="Filter by name or description\u2026" autocomplete="off"><span id="qcount" class="qcount" role="status" aria-live="polite"></span></p>
 </header>
 <main class="wrap">
 {chr(10).join(sections)}
 </main>
+<script>
+(function(){{
+  var q = document.getElementById('q');
+  var count = document.getElementById('qcount');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main > section'));
+  var total = cards.length;
+  function text(card){{
+    return (card.dataset.search || (card.dataset.search = card.textContent.toLowerCase()));
+  }}
+  function filter(){{
+    var v = q.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){{
+      var match = !v || text(card).indexOf(v) !== -1;
+      card.hidden = !match;
+      if (match) shown++;
+    }});
+    sections.forEach(function(sec){{
+      var any = sec.querySelectorAll('.card:not([hidden])').length > 0;
+      sec.hidden = !any;
+    }});
+    count.textContent = v ? (shown + ' of ' + total + ' match \u201c' + q.value + '\u201d') : '';
+  }}
+  q.addEventListener('input', filter);
+}})();
+</script>
 <footer class="wrap">
 <p>Made by <a href="https://github.lewismoten.com/">Lewis Moten</a>. Each repository has its own MIT license and README. AvioWeave name, icons, logos and social preview images are © Lewis Moten; see <a href="https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md">TRADEMARKS</a>. This page is generated from <a href="https://github.com/{owner}/avioweave.github.io/blob/main/repos.json">repos.json</a>.</p>
 </footer>

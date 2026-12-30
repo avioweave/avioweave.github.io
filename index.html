@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AvioWeave: browser flight simulation, one small library at a time</title>
-<meta name="description" content="AvioWeave is a family of 57 small, reusable, open-source libraries and apps for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.">
+<meta name="description" content="AvioWeave is a family of 71 small, reusable, open-source libraries and apps for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.">
 <link rel="canonical" href="https://avioweave.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AvioWeave: open-source flight simulation in your browser">
-<meta property="og:description" content="AvioWeave is a family of 57 small, reusable, open-source libraries and apps for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.">
+<meta property="og:description" content="AvioWeave is a family of 71 small, reusable, open-source libraries and apps for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.">
 <meta property="og:url" content="https://avioweave.github.io/">
 <meta property="og:site_name" content="AvioWeave">
 <meta property="og:image" content="https://avioweave.github.io/brand/social-preview.jpg">
@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AvioWeave">
-<meta name="twitter:description" content="AvioWeave is a family of 57 small, reusable, open-source libraries and apps for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.">
+<meta name="twitter:description" content="AvioWeave is a family of 71 small, reusable, open-source libraries and apps for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.">
 <meta name="twitter:image" content="https://avioweave.github.io/brand/social-preview.jpg">
 <meta name="twitter:image:alt" content="AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.">
 <link rel="icon" href="brand/favicon.ico" sizes="any">
@@ -37,7 +37,10 @@ h1{font-size:2.2rem;margin:0 0 6px;letter-spacing:-.01em;display:flex;align-item
 h1 img{width:56px;height:56px;border-radius:12px}
 .lede{font-size:1.1rem;max-width:62ch;margin:0 0 12px}
 .cta a{display:inline-block;margin:4px 8px 4px 0;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);text-decoration:none}
-nav.groups{display:flex;flex-wrap:wrap;gap:6px 14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+nav.groups{display:flex;flex-wrap:wrap;gap:6px 14px;padding:12px 0;font-size:.95rem}
+.search{display:flex;align-items:center;gap:10px;padding:10px 0 16px;border-bottom:1px solid var(--line)}
+.search input{flex:0 1 320px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);font:inherit}
+.qcount{color:var(--mut);font-size:.9rem}
 section{padding:20px 0 8px;scroll-margin-top:8px}
 h2{font-size:1.4rem;margin:0 0 2px}
 .gb{color:var(--mut);margin:0 0 14px;max-width:75ch}
@@ -56,15 +59,14 @@ h3 a:hover{text-decoration:underline}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 footer{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px solid var(--line);margin-top:24px}
 </style>
-    <link rel="icon" type="image/svg+xml" href="./icon.svg">
-    <link rel="icon" type="image/x-icon" href="./favicon.ico">
 </head>
 <body>
 <header class="wrap">
 <h1><img src="brand/avioweave-icon-rounded.svg" alt="" width="56" height="56">AvioWeave</h1>
-<p class="lede">A family of <!-- count -->57<!-- /count --> small, reusable, open-source pieces for flight simulation in the browser. Real USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school. Plain JavaScript, no drivers, no desktop software. Take one piece or all of them.</p>
+<p class="lede">A family of <!-- count -->71<!-- /count --> small, reusable, open-source pieces for flight simulation in the browser. Real USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school. Plain JavaScript, no drivers, no desktop software. Take one piece or all of them.</p>
 <p class="cta"><a href="https://avioweave.github.io/sim/">Try the sim</a><a href="https://github.com/avioweave">AvioWeave on GitHub</a></p>
 <nav class="groups" aria-label="Groups"><a href="#sim-and-world">Sim and world</a> <a href="#cockpit">Cockpit and instruments</a> <a href="#hardware">Hardware controllers</a> <a href="#audio">Radio and audio</a> <a href="#learning">Learning</a> <a href="#tools">Tools</a> <a href="#brand">Brand</a> <a href="#new">New</a></nav>
+<p class="search"><label for="q" class="vh">Filter repositories</label><input type="search" id="q" placeholder="Filter by name or description…" autocomplete="off"><span id="qcount" class="qcount" role="status" aria-live="polite"></span></p>
 </header>
 <main class="wrap">
 <section id="sim-and-world" aria-labelledby="h-sim-and-world">
@@ -378,7 +380,7 @@ footer{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px solid
 </div>
 </li>
 <li class="card" id="boulders">
-<a class="thumb" href="https://github.com/avioweave/boulders" tabindex="-1" aria-hidden="true"><div class="noimg" aria-hidden="true">Boulders</div></a>
+<a class="thumb" href="https://github.com/avioweave/boulders" tabindex="-1" aria-hidden="true"><img src="img/boulders.jpg" alt="AvioWeave Boulders" width="400" height="200" loading="lazy" decoding="async"></a>
 <div class="body">
 <h3><a href="https://github.com/avioweave/boulders">AvioWeave Boulders</a></h3>
 <p>AvioWeave Boulders (working codename): procedurally-generated boulder meshes, instanced across mountain slopes/elevation bands for natural rock cover.</p>
@@ -386,7 +388,7 @@ footer{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px solid
 </div>
 </li>
 <li class="card" id="bounded-cache">
-<a class="thumb" href="https://github.com/avioweave/bounded-cache" tabindex="-1" aria-hidden="true"><div class="noimg" aria-hidden="true">Bounded Cache</div></a>
+<a class="thumb" href="https://github.com/avioweave/bounded-cache" tabindex="-1" aria-hidden="true"><img src="img/bounded-cache.jpg" alt="AvioWeave Bounded Cache" width="400" height="200" loading="lazy" decoding="async"></a>
 <div class="body">
 <h3><a href="https://github.com/avioweave/bounded-cache">AvioWeave Bounded Cache</a></h3>
 <p>AvioWeave Bounded Cache (working name): zero-dependency bounded LRU caches, incl. coordinate-keyed variants. Ported from kognabo/cache-support.</p>
@@ -394,7 +396,7 @@ footer{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px solid
 </div>
 </li>
 <li class="card" id="caverns">
-<a class="thumb" href="https://github.com/avioweave/caverns" tabindex="-1" aria-hidden="true"><div class="noimg" aria-hidden="true">Caverns</div></a>
+<a class="thumb" href="https://github.com/avioweave/caverns" tabindex="-1" aria-hidden="true"><img src="img/caverns.jpg" alt="AvioWeave Caverns" width="400" height="200" loading="lazy" decoding="async"></a>
 <div class="body">
 <h3><a href="https://github.com/avioweave/caverns">AvioWeave Caverns</a></h3>
 <p>AvioWeave Caverns (working codename): procedural cave/cavern generation and gift-shop entryway for browser flight sims, grounded in Skyline Caverns and Luray Caverns.</p>
@@ -410,7 +412,7 @@ footer{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px solid
 </div>
 </li>
 <li class="card" id="foundation">
-<a class="thumb" href="https://github.com/avioweave/foundation" tabindex="-1" aria-hidden="true"><div class="noimg" aria-hidden="true">Foundation</div></a>
+<a class="thumb" href="https://github.com/avioweave/foundation" tabindex="-1" aria-hidden="true"><img src="img/foundation.jpg" alt="AvioWeave Foundation" width="400" height="200" loading="lazy" decoding="async"></a>
 <div class="body">
 <h3><a href="https://github.com/avioweave/foundation">AvioWeave Foundation</a></h3>
 <p>AvioWeave Foundation (working codename): deterministic seeded hash, PRNG, noise, math, coordinate-wrapping and Voronoi primitives, ported from Kognabo.</p>
@@ -418,7 +420,7 @@ footer{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px solid
 </div>
 </li>
 <li class="card" id="garden">
-<a class="thumb" href="https://github.com/avioweave/garden" tabindex="-1" aria-hidden="true"><div class="noimg" aria-hidden="true">Garden</div></a>
+<a class="thumb" href="https://github.com/avioweave/garden" tabindex="-1" aria-hidden="true"><img src="img/garden.jpg" alt="AvioWeave Garden" width="400" height="200" loading="lazy" decoding="async"></a>
 <div class="body">
 <h3><a href="https://github.com/avioweave/garden">AvioWeave Garden</a></h3>
 <p>AvioWeave Garden: cultivated ornamentals and food crops for three.js, planted in beds/rows/borders — working codename, not yet confirmed. Part of the AvioWeave family.</p>
@@ -426,7 +428,7 @@ footer{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px solid
 </div>
 </li>
 <li class="card" id="geomath">
-<a class="thumb" href="https://github.com/avioweave/geomath" tabindex="-1" aria-hidden="true"><div class="noimg" aria-hidden="true">Geomath</div></a>
+<a class="thumb" href="https://github.com/avioweave/geomath" tabindex="-1" aria-hidden="true"><img src="img/geomath.jpg" alt="AvioWeave Geomath" width="400" height="200" loading="lazy" decoding="async"></a>
 <div class="body">
 <h3><a href="https://github.com/avioweave/geomath">AvioWeave Geomath</a></h3>
 <p>AvioWeave Geomath (working name): zero-dependency spherical geometry (angular distance, great-circle points, local tangent frames). Ported from kognabo/spherical-core.</p>
@@ -450,11 +452,11 @@ footer{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px solid
 </div>
 </li>
 <li class="card" id="midi-player">
-<a class="thumb" href="https://github.com/avioweave/midi-player" tabindex="-1" aria-hidden="true"><img src="img/midi-player.jpg" alt="AvioWeave Midi Player" width="400" height="200" loading="lazy" decoding="async"></a>
+<a class="thumb" href="https://avioweave.github.io/midi-player/" tabindex="-1" aria-hidden="true"><img src="img/midi-player.jpg" alt="AvioWeave Midi Player" width="400" height="200" loading="lazy" decoding="async"></a>
 <div class="body">
-<h3><a href="https://github.com/avioweave/midi-player">AvioWeave Midi Player</a></h3>
+<h3><a href="https://avioweave.github.io/midi-player/">AvioWeave Midi Player</a></h3>
 <p>A standalone, npm-packageable browser MIDI player: plays MIDI by pitch-shifting a small set of synthesized/recorded samples, no third-party soundbank.</p>
-<p class="links"><a href="https://github.com/avioweave/midi-player">Source<span class="vh"> of AvioWeave Midi Player</span></a></p>
+<p class="links"><a href="https://avioweave.github.io/midi-player/">Live demo<span class="vh"> of AvioWeave Midi Player</span></a> · <a href="https://github.com/avioweave/midi-player">Source<span class="vh"> of AvioWeave Midi Player</span></a></p>
 </div>
 </li>
 <li class="card" id="pets">
@@ -569,9 +571,148 @@ footer{color:var(--mut);font-size:.9rem;padding:24px 0 40px;border-top:1px solid
 <p class="links"><a href="https://github.com/avioweave/wineries">Source<span class="vh"> of AvioWeave Wineries</span></a></p>
 </div>
 </li>
+<li class="card" id="automobiles">
+<a class="thumb" href="https://github.com/avioweave/automobiles" tabindex="-1" aria-hidden="true"><img src="img/automobiles.jpg" alt="AvioWeave Automobiles" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://github.com/avioweave/automobiles">AvioWeave Automobiles</a></h3>
+<p>AvioWeave Automobiles: cars and trucks for the county sim&#x27;s roads.</p>
+<p class="links"><a href="https://github.com/avioweave/automobiles">Source<span class="vh"> of AvioWeave Automobiles</span></a></p>
+</div>
+</li>
+<li class="card" id="boating-school">
+<a class="thumb" href="https://avioweave.github.io/boating-school/" tabindex="-1" aria-hidden="true"><img src="img/boating-school.jpg" alt="AvioWeave Boating School" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://avioweave.github.io/boating-school/">AvioWeave Boating School</a></h3>
+<p>AvioWeave Boating School: a browser boating-safety trainer (aids to navigation, more courses planned), built on the Ground School platform engine.</p>
+<p class="links"><a href="https://avioweave.github.io/boating-school/">Live demo<span class="vh"> of AvioWeave Boating School</span></a> · <a href="https://github.com/avioweave/boating-school">Source<span class="vh"> of AvioWeave Boating School</span></a></p>
+</div>
+</li>
+<li class="card" id="buildings">
+<a class="thumb" href="https://avioweave.github.io/buildings/" tabindex="-1" aria-hidden="true"><img src="img/buildings.jpg" alt="AvioWeave Buildings" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://avioweave.github.io/buildings/">AvioWeave Buildings</a></h3>
+<p>AvioWeave Buildings: procedural three.js buildings from footprint, height, roof, zoning, type and year built (LODs, PBR, day/night, holiday decorations).</p>
+<p class="links"><a href="https://avioweave.github.io/buildings/">Live demo<span class="vh"> of AvioWeave Buildings</span></a> · <a href="https://github.com/avioweave/buildings">Source<span class="vh"> of AvioWeave Buildings</span></a></p>
+</div>
+</li>
+<li class="card" id="cemeteries">
+<a class="thumb" href="https://github.com/avioweave/cemeteries" tabindex="-1" aria-hidden="true"><img src="img/cemeteries.jpg" alt="AvioWeave Cemeteries" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://github.com/avioweave/cemeteries">AvioWeave Cemeteries</a></h3>
+<p>Procedural cemetery-generation library for three.js: markers, graves, plot layout, mourning objects, paths. Part of the AvioWeave family. Vision/scoping stage.</p>
+<p class="links"><a href="https://github.com/avioweave/cemeteries">Source<span class="vh"> of AvioWeave Cemeteries</span></a></p>
+</div>
+</li>
+<li class="card" id="decals">
+<a class="thumb" href="https://avioweave.github.io/decals/" tabindex="-1" aria-hidden="true"><img src="img/decals.jpg" alt="AvioWeave Decals" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://avioweave.github.io/decals/">AvioWeave Decals</a></h3>
+<p>AvioWeave Decals: reusable ground details (painted markings, airport tiedowns, utility covers) with cited dimensions, PBR presets, instancing runtime and shape matcher.</p>
+<p class="links"><a href="https://avioweave.github.io/decals/">Live demo<span class="vh"> of AvioWeave Decals</span></a> · <a href="https://github.com/avioweave/decals">Source<span class="vh"> of AvioWeave Decals</span></a></p>
+</div>
+</li>
+<li class="card" id="emergency-services">
+<a class="thumb" href="https://github.com/avioweave/emergency-services" tabindex="-1" aria-hidden="true"><img src="img/emergency-services.jpg" alt="AvioWeave Emergency Services" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://github.com/avioweave/emergency-services">AvioWeave Emergency Services</a></h3>
+<p>AvioWeave Emergency Services: police, fire/EMS vehicles &amp; stations, jail, hospital, E911 dispatch center, and dispatch audio for the county sim.</p>
+<p class="links"><a href="https://github.com/avioweave/emergency-services">Source<span class="vh"> of AvioWeave Emergency Services</span></a></p>
+</div>
+</li>
+<li class="card" id="gamepad">
+<a class="thumb" href="https://github.com/avioweave/gamepad" tabindex="-1" aria-hidden="true"><img src="img/gamepad.jpg" alt="AvioWeave Gamepad" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://github.com/avioweave/gamepad">AvioWeave Gamepad</a></h3>
+<p>AvioWeave Gamepad: read a wireless gamepad (X/D switch, USB receiver) in the browser and fly with it.</p>
+<p class="links"><a href="https://github.com/avioweave/gamepad">Source<span class="vh"> of AvioWeave Gamepad</span></a></p>
+</div>
+</li>
+<li class="card" id="heavy-equipment">
+<a class="thumb" href="https://github.com/avioweave/heavy-equipment" tabindex="-1" aria-hidden="true"><img src="img/heavy-equipment.jpg" alt="AvioWeave Heavy Equipment" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://github.com/avioweave/heavy-equipment">AvioWeave Heavy Equipment</a></h3>
+<p>AvioWeave Heavy Equipment: construction and paving machinery for browser flight sims.</p>
+<p class="links"><a href="https://github.com/avioweave/heavy-equipment">Source<span class="vh"> of AvioWeave Heavy Equipment</span></a></p>
+</div>
+</li>
+<li class="card" id="interiors">
+<a class="thumb" href="https://avioweave.github.io/interiors/" tabindex="-1" aria-hidden="true"><img src="img/interiors.jpg" alt="AvioWeave Interiors" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://avioweave.github.io/interiors/">AvioWeave Interiors</a></h3>
+<p>AvioWeave Interiors: procedurally generated walkable building interiors for three.js, consistent with a real exterior footprint and known door/window positions. Part of the AvioWeave family.</p>
+<p class="links"><a href="https://avioweave.github.io/interiors/">Live demo<span class="vh"> of AvioWeave Interiors</span></a> · <a href="https://github.com/avioweave/interiors">Source<span class="vh"> of AvioWeave Interiors</span></a></p>
+</div>
+</li>
+<li class="card" id="midi-editor">
+<a class="thumb" href="https://avioweave.github.io/midi-editor/" tabindex="-1" aria-hidden="true"><img src="img/midi-editor.jpg" alt="AvioWeave Midi Editor" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://avioweave.github.io/midi-editor/">AvioWeave Midi Editor</a></h3>
+<p>Browser-based piano-roll editor for Standard MIDI Files, inspired by GameMaker Sandbox Edition&#x27;s music editor UX</p>
+<p class="links"><a href="https://avioweave.github.io/midi-editor/">Live demo<span class="vh"> of AvioWeave Midi Editor</span></a> · <a href="https://github.com/avioweave/midi-editor">Source<span class="vh"> of AvioWeave Midi Editor</span></a></p>
+</div>
+</li>
+<li class="card" id="parks">
+<a class="thumb" href="https://github.com/avioweave/parks" tabindex="-1" aria-hidden="true"><img src="img/parks.jpg" alt="AvioWeave Parks" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://github.com/avioweave/parks">AvioWeave Parks</a></h3>
+<p>AvioWeave Parks: parks &amp; recreation infrastructure for browser flight sims -- camping, trails, playgrounds, courts, fields, pools, overlooks, pedestrian bridges.</p>
+<p class="links"><a href="https://github.com/avioweave/parks">Source<span class="vh"> of AvioWeave Parks</span></a></p>
+</div>
+</li>
+<li class="card" id="religious-institutions">
+<a class="thumb" href="https://github.com/avioweave/religious-institutions" tabindex="-1" aria-hidden="true"><img src="img/religious-institutions.jpg" alt="AvioWeave Religious Institutions" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://github.com/avioweave/religious-institutions">AvioWeave Religious Institutions</a></h3>
+<p>placeholder</p>
+<p class="links"><a href="https://github.com/avioweave/religious-institutions">Source<span class="vh"> of AvioWeave Religious Institutions</span></a></p>
+</div>
+</li>
+<li class="card" id="road-work">
+<a class="thumb" href="https://github.com/avioweave/road-work" tabindex="-1" aria-hidden="true"><img src="img/road-work.jpg" alt="AvioWeave Road Work" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://github.com/avioweave/road-work">AvioWeave Road Work</a></h3>
+<p>AvioWeave Road Work: road-crew work-zone traffic control plus the road/utility work-in-progress state and equipment.</p>
+<p class="links"><a href="https://github.com/avioweave/road-work">Source<span class="vh"> of AvioWeave Road Work</span></a></p>
+</div>
+</li>
+<li class="card" id="watercraft">
+<a class="thumb" href="https://github.com/avioweave/watercraft" tabindex="-1" aria-hidden="true"><img src="img/watercraft.jpg" alt="AvioWeave Watercraft" width="400" height="200" loading="lazy" decoding="async"></a>
+<div class="body">
+<h3><a href="https://github.com/avioweave/watercraft">AvioWeave Watercraft</a></h3>
+<p>AvioWeave Watercraft: canoes, kayaks and small boats for browser flight sims.</p>
+<p class="links"><a href="https://github.com/avioweave/watercraft">Source<span class="vh"> of AvioWeave Watercraft</span></a></p>
+</div>
+</li>
 </ul>
 </section>
 </main>
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var count = document.getElementById('qcount');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main > section'));
+  var total = cards.length;
+  function text(card){
+    return (card.dataset.search || (card.dataset.search = card.textContent.toLowerCase()));
+  }
+  function filter(){
+    var v = q.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = !v || text(card).indexOf(v) !== -1;
+      card.hidden = !match;
+      if (match) shown++;
+    });
+    sections.forEach(function(sec){
+      var any = sec.querySelectorAll('.card:not([hidden])').length > 0;
+      sec.hidden = !any;
+    });
+    count.textContent = v ? (shown + ' of ' + total + ' match “' + q.value + '”') : '';
+  }
+  q.addEventListener('input', filter);
+})();
+</script>
 <footer class="wrap">
 <p>Made by <a href="https://github.lewismoten.com/">Lewis Moten</a>. Each repository has its own MIT license and README. AvioWeave name, icons, logos and social preview images are © Lewis Moten; see <a href="https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md">TRADEMARKS</a>. This page is generated from <a href="https://github.com/avioweave/avioweave.github.io/blob/main/repos.json">repos.json</a>.</p>
 </footer>

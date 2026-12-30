@@ -6,7 +6,7 @@
 [![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](brand/social-preview-640.jpg)](https://avioweave.github.io/)
 
 The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
-<!-- count -->57<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
+<!-- count -->71<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
 Each one lives in its own repository in the [avioweave organization](https://github.com/avioweave) with its own README,
 demo and MIT license, so you can take a single piece (say, the yoke reader or the flight instruments) without the rest.
 
@@ -125,7 +125,7 @@ Recently published, not sorted into a group yet.
 | [AvioWeave Geomath](https://github.com/avioweave/geomath) | AvioWeave Geomath (working name): zero-dependency spherical geometry (angular distance, great-circle points, local tangent frames). Ported from kognabo/spherical-core. |  |
 | [AvioWeave Menagerie](https://github.com/avioweave/menagerie) | Larger animals for browser flight sims: Smithsonian Conservation Biology Institute-style exotics and rural/farm livestock. |  |
 | [AvioWeave Midi Forge](https://github.com/avioweave/midi-forge) | AvioWeave MIDI Forge (working name): seed-driven procedural instrumentals for radio stations, ported from Kognabo. |  |
-| [AvioWeave Midi Player](https://github.com/avioweave/midi-player) | A standalone, npm-packageable browser MIDI player: plays MIDI by pitch-shifting a small set of synthesized/recorded samples, no third-party soundbank. |  |
+| [AvioWeave Midi Player](https://github.com/avioweave/midi-player) | A standalone, npm-packageable browser MIDI player: plays MIDI by pitch-shifting a small set of synthesized/recorded samples, no third-party soundbank. | [Open](https://avioweave.github.io/midi-player/) |
 | [AvioWeave Pets](https://github.com/avioweave/pets) | Domesticated companion and working animals for browser flight sims: cats and dogs by breed, humane society context, and K-9 units. |  |
 | [AvioWeave Shuttle](https://github.com/avioweave/shuttle) | AvioWeave Shuttle: a declared-intent object scripting language for sim/asset scripters. |  |
 | [AvioWeave Signs](https://github.com/avioweave/signs) | AvioWeave Signs (working name): a sign/billboard system for roads, airports, railroads and trails, built from field observations. |  |
@@ -140,6 +140,20 @@ Recently published, not sorted into a group yet.
 | [AvioWeave Weather](https://github.com/avioweave/weather) | An in-world weather system: what you see, what you hear on the radio, and what it does to flight. |  |
 | [AvioWeave Wildlife](https://github.com/avioweave/wildlife) | Native small wildlife for browser flight sims: birds, fish, turtles, frogs, toads and similar species. |  |
 | [AvioWeave Wineries](https://github.com/avioweave/wineries) | Vineyards and wineries for browser flight sims: rows, trellising, the processing/labeling side of winemaking. |  |
+| [AvioWeave Automobiles](https://github.com/avioweave/automobiles) | AvioWeave Automobiles: cars and trucks for the county sim's roads. |  |
+| [AvioWeave Boating School](https://github.com/avioweave/boating-school) | AvioWeave Boating School: a browser boating-safety trainer (aids to navigation, more courses planned), built on the Ground School platform engine. | [Open](https://avioweave.github.io/boating-school/) |
+| [AvioWeave Buildings](https://github.com/avioweave/buildings) | AvioWeave Buildings: procedural three.js buildings from footprint, height, roof, zoning, type and year built (LODs, PBR, day/night, holiday decorations). | [Open](https://avioweave.github.io/buildings/) |
+| [AvioWeave Cemeteries](https://github.com/avioweave/cemeteries) | Procedural cemetery-generation library for three.js: markers, graves, plot layout, mourning objects, paths. Part of the AvioWeave family. Vision/scoping stage. |  |
+| [AvioWeave Decals](https://github.com/avioweave/decals) | AvioWeave Decals: reusable ground details (painted markings, airport tiedowns, utility covers) with cited dimensions, PBR presets, instancing runtime and shape matcher. | [Open](https://avioweave.github.io/decals/) |
+| [AvioWeave Emergency Services](https://github.com/avioweave/emergency-services) | AvioWeave Emergency Services: police, fire/EMS vehicles & stations, jail, hospital, E911 dispatch center, and dispatch audio for the county sim. |  |
+| [AvioWeave Gamepad](https://github.com/avioweave/gamepad) | AvioWeave Gamepad: read a wireless gamepad (X/D switch, USB receiver) in the browser and fly with it. |  |
+| [AvioWeave Heavy Equipment](https://github.com/avioweave/heavy-equipment) | AvioWeave Heavy Equipment: construction and paving machinery for browser flight sims. |  |
+| [AvioWeave Interiors](https://github.com/avioweave/interiors) | AvioWeave Interiors: procedurally generated walkable building interiors for three.js, consistent with a real exterior footprint and known door/window positions. Part of the AvioWeave family. | [Open](https://avioweave.github.io/interiors/) |
+| [AvioWeave Midi Editor](https://github.com/avioweave/midi-editor) | Browser-based piano-roll editor for Standard MIDI Files, inspired by GameMaker Sandbox Edition's music editor UX | [Open](https://avioweave.github.io/midi-editor/) |
+| [AvioWeave Parks](https://github.com/avioweave/parks) | AvioWeave Parks: parks & recreation infrastructure for browser flight sims -- camping, trails, playgrounds, courts, fields, pools, overlooks, pedestrian bridges. |  |
+| [AvioWeave Religious Institutions](https://github.com/avioweave/religious-institutions) | placeholder |  |
+| [AvioWeave Road Work](https://github.com/avioweave/road-work) | AvioWeave Road Work: road-crew work-zone traffic control plus the road/utility work-in-progress state and equipment. |  |
+| [AvioWeave Watercraft](https://github.com/avioweave/watercraft) | AvioWeave Watercraft: canoes, kayaks and small boats for browser flight sims. |  |
 <!-- repos:end -->
 
 ## How the pieces fit together
