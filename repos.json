@@ -1738,27 +1738,6 @@
       "image": ""
     },
     {
-      "name": "driving-school",
-      "group": "learning",
-      "title": "AvioWeave Driving School (working codename)",
-      "blurb": "AvioWeave Driving School (working codename, not yet confirmed): a browser driver's-licensing trainer (noncommercial license ladder released; CDL, motorcycle, towing, IDP and more planned), built on the Ground School platform engine.",
-      "alt": "",
-      "url": "https://github.com/avioweave/driving-school",
-      "description": "AvioWeave Driving School (working codename, unconfirmed): a browser driver's-licensing trainer. Noncommercial license ladder released; CDL, motorcycle, towing, IDP and more coming soon.",
-      "topics": [
-        "avioweave",
-        "dmv",
-        "driver-education",
-        "driving",
-        "spaced-repetition"
-      ],
-      "pushed": "2026-12-31",
-      "archived": false,
-      "demo": "https://avioweave.github.io/driving-school/",
-      "version": "",
-      "image": ""
-    },
-    {
       "name": "fields",
       "group": "new",
       "title": "AvioWeave Fields",
@@ -1866,6 +1845,27 @@
       "pushed": "2026-12-31",
       "archived": false,
       "demo": "https://avioweave.github.io/rigging/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "driving-school",
+      "group": "learning",
+      "title": "AvioWeave Driving School (working codename)",
+      "blurb": "AvioWeave Driving School (working codename, not yet confirmed): a browser driver's-licensing trainer (noncommercial license ladder released; CDL, motorcycle, towing, IDP and more planned), built on the Ground School platform engine.",
+      "alt": "",
+      "url": "https://github.com/avioweave/driving-school",
+      "description": "AvioWeave Driving School (working codename, unconfirmed): a browser driver's-licensing trainer. Noncommercial license ladder released; CDL, motorcycle, towing, IDP and more coming soon.",
+      "topics": [
+        "avioweave",
+        "dmv",
+        "driver-education",
+        "driving",
+        "spaced-repetition"
+      ],
+      "pushed": "2026-12-31",
+      "archived": false,
+      "demo": "https://avioweave.github.io/driving-school/",
       "version": "",
       "image": ""
     }
