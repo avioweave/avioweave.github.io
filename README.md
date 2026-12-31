@@ -6,7 +6,7 @@
 [![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](brand/social-preview-640.jpg)](https://avioweave.github.io/)
 
 The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
-<!-- count -->71<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
+<!-- count -->82<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
 Each one lives in its own repository in the [avioweave organization](https://github.com/avioweave) with its own README,
 demo and MIT license, so you can take a single piece (say, the yoke reader or the flight instruments) without the rest.
 
@@ -35,7 +35,7 @@ The sim itself and the pieces that build its world: terrain, trees, aircraft, pa
 | Repository | What it is | Live demo |
 | --- | --- | --- |
 | [AvioWeave Sim](https://github.com/avioweave/sim) `v0.3.2` | Drive, fly and paddle a real US county built only from public data | [Open](https://avioweave.github.io/sim/) |
-| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.8.0` | Free aerial imagery turned into small material maps for browser flight sims |  |
+| [AvioWeave Terrain](https://github.com/avioweave/terrain) `v0.8.0` | Free aerial imagery turned into small material maps for browser flight sims | [Open](https://avioweave.github.io/terrain/) |
 | [AvioWeave Maps](https://github.com/avioweave/maps) `v0.1.3` | World-wide ground material cells (grass, forest, fields, pavement, water) by coordinates; the sim's ground comes from them | [Open](https://avioweave.github.io/maps/) |
 | [AvioWeave Hangar](https://github.com/avioweave/hangar) `v0.12.0` | 3D aircraft models for browser games, in three levels of detail | [Open](https://avioweave.github.io/hangar/) |
 | [AvioWeave Liveries](https://github.com/avioweave/liveries) `v0.1.8` | A paint factory of recolorable aircraft designs for five vehicle types | [Open](https://avioweave.github.io/liveries/) |
@@ -88,7 +88,8 @@ Free study for student pilots.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Ground School](https://github.com/avioweave/ground-school) `v0.49.2` | Free browser study for student pilots, one course at a time | [Open](https://avioweave.github.io/ground-school/) |
+| [AvioWeave Ground School](https://github.com/avioweave/ground-school) `v0.62.0` | Free browser study for student pilots, one course at a time | [Open](https://avioweave.github.io/ground-school/) |
+| [AvioWeave Driving School (working codename)](https://github.com/avioweave/driving-school) | AvioWeave Driving School (working codename, not yet confirmed): a browser driver's-licensing trainer (noncommercial license ladder released; CDL, motorcycle, towing, IDP and more planned), built on the Ground School platform engine. | [Open](https://avioweave.github.io/driving-school/) |
 
 ### Tools
 
@@ -113,47 +114,57 @@ Recently published, not sorted into a group yet.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Airwaves](https://github.com/avioweave/airwaves) | AvioWeave Airwaves: in-sim music radio stations with phrase-splitting and DJ-interrupt tooling — vision stage, no code yet. |  |
-| [AvioWeave Apiaries](https://github.com/avioweave/apiaries) | Beekeeping for browser flight sims: hives, apiary layouts, and the tools and labeling used to harvest and sell honey. |  |
+| [AvioWeave Airwaves](https://github.com/avioweave/airwaves) | AvioWeave Airwaves: in-sim music radio stations with phrase-splitting and DJ-interrupt tooling — vision stage, no code yet. | [Open](https://avioweave.github.io/airwaves/) |
+| [AvioWeave Apiaries](https://github.com/avioweave/apiaries) | Beekeeping for browser flight sims: hives, apiary layouts, and the tools and labeling used to harvest and sell honey. | [Open](https://avioweave.github.io/apiaries/) |
 | [AvioWeave Avioweave](https://github.com/avioweave/avioweave) | AvioWeave org roadmap and cross-repo issue tracker — the open-world sandbox initiative. |  |
-| [AvioWeave Boulders](https://github.com/avioweave/boulders) | AvioWeave Boulders: procedurally-generated boulder meshes, instanced across mountain slopes/elevation bands for natural rock cover — vision stage, scaffold only so far. |  |
+| [AvioWeave Boulders](https://github.com/avioweave/boulders) | AvioWeave Boulders: procedurally-generated boulder meshes, instanced across mountain slopes/elevation bands for natural rock cover — vision stage, scaffold only so far. | [Open](https://avioweave.github.io/boulders/) |
 | [AvioWeave Bounded Cache](https://github.com/avioweave/bounded-cache) | Zero-dependency bounded LRU caches, incl. coordinate-keyed variants, ported and tested from kognabo/cache-support. |  |
-| [AvioWeave Caverns](https://github.com/avioweave/caverns) | AvioWeave Caverns: procedural cave/cavern generation and gift-shop entryway for browser flight sims, grounded in Skyline Caverns and Luray Caverns — vision stage, no code yet. |  |
-| [AvioWeave Charts](https://github.com/avioweave/charts) | Framework-agnostic chart scale/tick/series/theme/transition/spectrum helpers, ported and tested from Kognabo. |  |
-| [AvioWeave Foundation](https://github.com/avioweave/foundation) | Deterministic seeded hash, PRNG, noise, math, coordinate-wrapping and Voronoi primitives, ported and tested from Kognabo — the shared base other AvioWeave repos are meant to build on. |  |
-| [AvioWeave Garden](https://github.com/avioweave/garden) | AvioWeave Garden: cultivated ornamentals and food crops for three.js, planted in beds/rows/borders — scaffold only, blocked on avioweave/plants' growth-stage engine. Part of the AvioWeave family. |  |
-| [AvioWeave Geomath](https://github.com/avioweave/geomath) | Zero-dependency spherical geometry (angular distance, great-circle points, local tangent frames), ported and tested from kognabo/spherical-core. |  |
-| [AvioWeave Menagerie](https://github.com/avioweave/menagerie) | Larger animals for browser flight sims: Smithsonian Conservation Biology Institute-style exotics and rural/farm livestock. |  |
-| [AvioWeave Midi Forge](https://github.com/avioweave/midi-forge) | Seed-driven, genre-extensible procedural instrumentals for radio stations, ported from Kognabo's bworlds and tested (33 passing tests). Feeds Airwaves. |  |
+| [AvioWeave Caverns](https://github.com/avioweave/caverns) | AvioWeave Caverns: procedural cave/cavern generation and gift-shop entryway for browser flight sims, grounded in Skyline Caverns and Luray Caverns — vision stage, no code yet. | [Open](https://avioweave.github.io/caverns/) |
+| [AvioWeave Charts](https://github.com/avioweave/charts) | Framework-agnostic chart scale/tick/series/theme/transition/spectrum helpers, ported and tested from Kognabo. | [Open](https://avioweave.github.io/charts/) |
+| [AvioWeave Foundation](https://github.com/avioweave/foundation) | Deterministic seeded hash, PRNG, noise, math, coordinate-wrapping and Voronoi primitives, ported and tested from Kognabo — the shared base other AvioWeave repos are meant to build on. | [Open](https://avioweave.github.io/foundation/) |
+| [AvioWeave Garden](https://github.com/avioweave/garden) | AvioWeave Garden: cultivated ornamentals and food crops for three.js, planted in beds/rows/borders — scaffold only, blocked on avioweave/plants' growth-stage engine. Part of the AvioWeave family. | [Open](https://avioweave.github.io/garden/) |
+| [AvioWeave Geomath](https://github.com/avioweave/geomath) | Zero-dependency spherical geometry (angular distance, great-circle points, local tangent frames), ported and tested from kognabo/spherical-core. | [Open](https://avioweave.github.io/geomath/) |
+| [AvioWeave Menagerie](https://github.com/avioweave/menagerie) | Larger animals for browser flight sims: Smithsonian Conservation Biology Institute-style exotics and rural/farm livestock. | [Open](https://avioweave.github.io/menagerie/) |
+| [AvioWeave Midi Forge](https://github.com/avioweave/midi-forge) | Seed-driven, genre-extensible procedural instrumentals for radio stations, ported from Kognabo's bworlds and tested (33 passing tests). Feeds Airwaves. | [Open](https://avioweave.github.io/midi-forge/) |
 | [AvioWeave Midi Player](https://github.com/avioweave/midi-player) | A standalone, npm-packageable browser MIDI player: plays MIDI by pitch-shifting a small set of synthesized/recorded samples, no third-party soundbank. | [Open](https://avioweave.github.io/midi-player/) |
-| [AvioWeave Pets](https://github.com/avioweave/pets) | Domesticated companion and working animals for browser flight sims: cats and dogs by breed, humane society context, and K-9 units. |  |
+| [AvioWeave Pets](https://github.com/avioweave/pets) | Domesticated companion and working animals for browser flight sims: cats and dogs by breed, humane society context, and K-9 units. | [Open](https://avioweave.github.io/pets/) |
 | [AvioWeave Shuttle](https://github.com/avioweave/shuttle) | AvioWeave Shuttle: a declared-intent object scripting language for sim/asset scripters. |  |
-| [AvioWeave Signs](https://github.com/avioweave/signs) | AvioWeave Signs: a sign/billboard system for roads, airports, railroads and trails — field observations are being catalogued, the geometry system itself isn't built yet. |  |
-| [AvioWeave Skein](https://github.com/avioweave/skein) | AvioWeave Skein: a browser IDE for Shuttle scripts, with syntax highlighting and easy git save — name under consideration, vision stage, no code yet. |  |
-| [AvioWeave Sound Forge](https://github.com/avioweave/sound-forge) | A browser sound-effects generator for AvioWeave, in the spirit of sfxr/bfxr but aimed at aviation and sim sounds. |  |
-| [AvioWeave Sounds](https://github.com/avioweave/sounds) | A sound effects library for AvioWeave: engines, warnings, cabin and ground crew voices, and vehicle detail audio. |  |
-| [AvioWeave Typeface](https://github.com/avioweave/typeface) | Custom OCR-readable type family with real OpenType features, built to avoid third-party font licensing risk; ported and tested from Kognabo, though which of four design concepts to finish is still an open question (see README). |  |
-| [AvioWeave Ui Controls](https://github.com/avioweave/ui-controls) | Browser-rendered game UI controls (action bars, radial menus, direction pads, HUD bars, minimap, 230+ exports), ported and tested from Kognabo. Distinct from avioweave/controls (physical hardware). |  |
+| [AvioWeave Signs](https://github.com/avioweave/signs) | AvioWeave Signs: a sign/billboard system for roads, airports, railroads and trails — field observations are being catalogued, the geometry system itself isn't built yet. | [Open](https://avioweave.github.io/signs/) |
+| [AvioWeave Skein](https://github.com/avioweave/skein) | AvioWeave Skein: a browser IDE for Shuttle scripts, with syntax highlighting and easy git save — name under consideration, vision stage, no code yet. | [Open](https://avioweave.github.io/skein/) |
+| [AvioWeave Sound Forge](https://github.com/avioweave/sound-forge) | A browser sound-effects generator for AvioWeave, in the spirit of sfxr/bfxr but aimed at aviation and sim sounds. | [Open](https://avioweave.github.io/sound-forge/) |
+| [AvioWeave Sounds](https://github.com/avioweave/sounds) | A sound effects library for AvioWeave: engines, warnings, cabin and ground crew voices, and vehicle detail audio. | [Open](https://avioweave.github.io/sounds/) |
+| [AvioWeave Typeface](https://github.com/avioweave/typeface) | Custom OCR-readable type family with real OpenType features, built to avoid third-party font licensing risk; ported and tested from Kognabo, though which of four design concepts to finish is still an open question (see README). | [Open](https://avioweave.github.io/typeface/) |
+| [AvioWeave Ui Controls](https://github.com/avioweave/ui-controls) | Browser-rendered game UI controls (action bars, radial menus, direction pads, HUD bars, minimap, 230+ exports), ported and tested from Kognabo. Distinct from avioweave/controls (physical hardware). | [Open](https://avioweave.github.io/ui-controls/) |
 | [AvioWeave Wardrobe](https://github.com/avioweave/wardrobe) | AvioWeave Wardrobe: clothing, accessories and hairstyles for AvioWeave People, exported as a JSON package — name under consideration, vision stage, no code yet. |  |
 | [AvioWeave Warp](https://github.com/avioweave/warp) | AvioWeave Warp: a web mesh editor with shared-UV base meshes (sculpted-prim style) and a grouped-basic-prims mode — name under consideration, vision stage, no code yet. |  |
-| [AvioWeave Water](https://github.com/avioweave/water) | Rivers, lakes, ponds and the ocean for browser flight sims: currents, flooding, ice and drought. |  |
-| [AvioWeave Weather](https://github.com/avioweave/weather) | An in-world weather system: what you see, what you hear on the radio, and what it does to flight. |  |
-| [AvioWeave Wildlife](https://github.com/avioweave/wildlife) | Native small wildlife for browser flight sims: birds, fish, turtles, frogs, toads and similar species. |  |
-| [AvioWeave Wineries](https://github.com/avioweave/wineries) | Vineyards and wineries for browser flight sims: rows, trellising, the processing/labeling side of winemaking. |  |
-| [AvioWeave Automobiles](https://github.com/avioweave/automobiles) | AvioWeave Automobiles: cars and trucks for the county sim's roads. |  |
+| [AvioWeave Water](https://github.com/avioweave/water) | Rivers, lakes, ponds and the ocean for browser flight sims: currents, flooding, ice and drought. | [Open](https://avioweave.github.io/water/) |
+| [AvioWeave Weather](https://github.com/avioweave/weather) | An in-world weather system: what you see, what you hear on the radio, and what it does to flight. | [Open](https://avioweave.github.io/weather/) |
+| [AvioWeave Wildlife](https://github.com/avioweave/wildlife) | Native small wildlife for browser flight sims: birds, fish, turtles, frogs, toads and similar species. | [Open](https://avioweave.github.io/wildlife/) |
+| [AvioWeave Wineries](https://github.com/avioweave/wineries) | Vineyards and wineries for browser flight sims: rows, trellising, the processing/labeling side of winemaking. | [Open](https://avioweave.github.io/wineries/) |
+| [AvioWeave Automobiles](https://github.com/avioweave/automobiles) | AvioWeave Automobiles: cars and trucks for the county sim's roads. | [Open](https://avioweave.github.io/automobiles/) |
 | [AvioWeave Boating School](https://github.com/avioweave/boating-school) | AvioWeave Boating School: a browser boating-safety trainer (aids to navigation, more courses planned), built on the Ground School platform engine. | [Open](https://avioweave.github.io/boating-school/) |
 | [AvioWeave Buildings](https://github.com/avioweave/buildings) | AvioWeave Buildings: procedural three.js buildings from footprint, height, roof, zoning, type and year built (LODs, PBR, day/night, holiday decorations). | [Open](https://avioweave.github.io/buildings/) |
-| [AvioWeave Cemeteries](https://github.com/avioweave/cemeteries) | Procedural cemetery-generation library for three.js: markers, graves, plot layout, mourning objects, paths. Part of the AvioWeave family. Vision/scoping stage. |  |
+| [AvioWeave Cemeteries](https://github.com/avioweave/cemeteries) | Procedural cemetery-generation library for three.js: markers, graves, plot layout, mourning objects, paths. Part of the AvioWeave family. Vision/scoping stage. | [Open](https://avioweave.github.io/cemeteries/) |
 | [AvioWeave Decals](https://github.com/avioweave/decals) | AvioWeave Decals: reusable ground details (painted markings, airport tiedowns, utility covers) with cited dimensions, PBR presets, instancing runtime and shape matcher. | [Open](https://avioweave.github.io/decals/) |
-| [AvioWeave Emergency Services](https://github.com/avioweave/emergency-services) | AvioWeave Emergency Services: police, fire/EMS vehicles & stations, jail, hospital, E911 dispatch center, and dispatch audio for the county sim. |  |
-| [AvioWeave Gamepad](https://github.com/avioweave/gamepad) | AvioWeave Gamepad: read a wireless gamepad (X/D switch, USB receiver) in the browser and fly with it. |  |
-| [AvioWeave Heavy Equipment](https://github.com/avioweave/heavy-equipment) | AvioWeave Heavy Equipment: construction and paving machinery for browser flight sims. |  |
+| [AvioWeave Emergency Services](https://github.com/avioweave/emergency-services) | AvioWeave Emergency Services: police, fire/EMS vehicles & stations, jail, hospital, E911 dispatch center, and dispatch audio for the county sim. | [Open](https://avioweave.github.io/emergency-services/) |
+| [AvioWeave Gamepad](https://github.com/avioweave/gamepad) | AvioWeave Gamepad: read a wireless gamepad (X/D switch, USB receiver) in the browser and fly with it. | [Open](https://avioweave.github.io/gamepad/) |
+| [AvioWeave Heavy Equipment](https://github.com/avioweave/heavy-equipment) | AvioWeave Heavy Equipment: construction and paving machinery for browser flight sims. | [Open](https://avioweave.github.io/heavy-equipment/) |
 | [AvioWeave Interiors](https://github.com/avioweave/interiors) | AvioWeave Interiors: procedurally generated walkable building interiors for three.js, consistent with a real exterior footprint and known door/window positions. Part of the AvioWeave family. | [Open](https://avioweave.github.io/interiors/) |
 | [AvioWeave Midi Editor](https://github.com/avioweave/midi-editor) | Browser-based piano-roll editor for Standard MIDI Files, inspired by GameMaker Sandbox Edition's music editor UX | [Open](https://avioweave.github.io/midi-editor/) |
-| [AvioWeave Parks](https://github.com/avioweave/parks) | AvioWeave Parks: parks & recreation infrastructure for browser flight sims -- camping, trails, playgrounds, courts, fields, pools, overlooks, pedestrian bridges. |  |
+| [AvioWeave Parks](https://github.com/avioweave/parks) | AvioWeave Parks: parks & recreation infrastructure for browser flight sims -- camping, trails, playgrounds, courts, fields, pools, overlooks, pedestrian bridges. | [Open](https://avioweave.github.io/parks/) |
 | [AvioWeave Religious Institutions](https://github.com/avioweave/religious-institutions) | placeholder |  |
-| [AvioWeave Road Work](https://github.com/avioweave/road-work) | AvioWeave Road Work: road-crew work-zone traffic control plus the road/utility work-in-progress state and equipment. |  |
-| [AvioWeave Watercraft](https://github.com/avioweave/watercraft) | AvioWeave Watercraft: canoes, kayaks and small boats for browser flight sims. |  |
+| [AvioWeave Road Work](https://github.com/avioweave/road-work) | AvioWeave Road Work: road-crew work-zone traffic control plus the road/utility work-in-progress state and equipment. | [Open](https://avioweave.github.io/road-work/) |
+| [AvioWeave Watercraft](https://github.com/avioweave/watercraft) | AvioWeave Watercraft: canoes, kayaks and small boats for browser flight sims. | [Open](https://avioweave.github.io/watercraft/) |
+| [AvioWeave Autopilot](https://github.com/avioweave/autopilot) | Classical-control-first flight automation for AvioWeave AI aircraft: PID hold modes (heading, altitude, airspeed, glideslope intercept), flight-plan sequencing, and multi-aircraft traffic management. | [Open](https://avioweave.github.io/autopilot/) |
+| [AvioWeave Carnival](https://github.com/avioweave/carnival) | AvioWeave Carnival: a traveling-show visual design library — rides, games, food and grounds, with seat/guest paths and SVG maps. Part of the AvioWeave family. | [Open](https://avioweave.github.io/carnival/) |
+| [AvioWeave Dialogue](https://github.com/avioweave/dialogue) | placeholder | [Open](https://avioweave.github.io/dialogue/) |
+| [AvioWeave Fields](https://github.com/avioweave/fields) | Farm-scale crop fields: large plots, rows, machinery-scale spacing, seasonal PBR materials for crops. Distinct from avioweave/garden (home/backyard beds). | [Open](https://avioweave.github.io/fields/) |
+| [AvioWeave Growth](https://github.com/avioweave/growth) | Shared growth/maturity engine for three.js: seasonal plant phenology (extracted from avioweave/plants) plus a generic age-stage lifecycle system (baby/child/teen/young-adult/mature/midlife/senior) for any organism. Part of the AvioWeave family. | [Open](https://avioweave.github.io/growth/) |
+| [AvioWeave Mazes](https://github.com/avioweave/mazes) | Maze generation for three.js: traditional hedge/corn/hay-bale mazes from an outline + entry/exit, and mirror mazes with reflection-aware layout — overhead + first-person navigation. Part of the AvioWeave family. | [Open](https://avioweave.github.io/mazes/) |
+| [AvioWeave Minds](https://github.com/avioweave/minds) | placeholder | [Open](https://avioweave.github.io/minds/) |
+| [AvioWeave Pathfinding](https://github.com/avioweave/pathfinding) | placeholder | [Open](https://avioweave.github.io/pathfinding/) |
+| [AvioWeave Quests](https://github.com/avioweave/quests) | Parameterized quest templates/grammars, world-state-aware instancing, a quest state machine, and light arc chaining for AvioWeave sims. | [Open](https://avioweave.github.io/quests/) |
+| [AvioWeave Rigging](https://github.com/avioweave/rigging) | AvioWeave Rigging: articulated joints for vehicles - hinges, linked axles, trailer connections - reusable math, no three.js required. | [Open](https://avioweave.github.io/rigging/) |
 <!-- repos:end -->
 
 ## How the pieces fit together

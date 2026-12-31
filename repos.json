@@ -78,7 +78,7 @@
       "blurb": "Free aerial imagery turned into small material maps for browser flight sims",
       "alt": "AvioWeave Terrain: from maps to flyable terrain. Three stacked layers of a river valley with an airstrip: an aerial photo, a flat material map and a rendered landscape at sunset.",
       "url": "https://github.com/avioweave/terrain",
-      "description": "AvioWeave Terrain. Part of the AvioWeave family. Turns free USDA NAIP aerial imagery and open map data into small material tiles for browser flight sims, for any US county.",
+      "description": "AvioWeave Terrain: a three.js heightfield/terrain-generation library (hills, rivers carved into the mesh, LOD, GeoJSON field-correction import) plus a Python pipeline turning USDA NAIP imagery and open map data into ground-material tiles for browser flight sims. Part of the AvioWeave family.",
       "topics": [
         "avioweave",
         "flight-simulator",
@@ -89,9 +89,9 @@
         "remote-sensing",
         "terrain"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/terrain/",
       "version": "v0.8.0",
       "imageSource": "https://repository-images.githubusercontent.com/1516951839/55591104-bb3c-4e12-81cf-2c74d44d8654",
       "image": "img/terrain.jpg"
@@ -185,7 +185,7 @@
         "threejs",
         "vrm"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "https://avioweave.github.io/people/",
       "version": "v0.3.0",
@@ -235,7 +235,7 @@
         "shaders",
         "threejs"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "https://avioweave.github.io/materials/",
       "version": "v0.1.1",
@@ -374,7 +374,7 @@
         "webhid",
         "webusb"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "https://avioweave.github.io/instrument-panel/",
       "version": "",
@@ -650,10 +650,10 @@
         "text-to-speech",
         "web-audio"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "https://avioweave.github.io/ground-school/",
-      "version": "v0.49.2",
+      "version": "v0.62.0",
       "imageSource": "https://repository-images.githubusercontent.com/1514861244/bd7be6fb-1f89-4ecb-b059-78d6c4249892",
       "image": "img/ground-school.jpg"
     },
@@ -764,9 +764,9 @@
         "simulation",
         "web-audio"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/airwaves/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517411650/fe4ec338-814a-4735-8a7c-3401b8935145",
       "image": "img/airwaves.jpg"
@@ -788,9 +788,9 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/apiaries/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517441426/43b151a5-df05-4d22-83db-ecd02982f939",
       "image": "img/apiaries.jpg"
@@ -810,7 +810,7 @@
         "project-management",
         "roadmap"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "",
       "version": "",
@@ -834,9 +834,9 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/boulders/",
       "version": "",
       "image": "img/boulders.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517519424/8aec6931-c81e-4b80-86fd-eaf169d7d938"
@@ -857,7 +857,7 @@
         "lru-cache",
         "zero-dependency"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "",
       "version": "",
@@ -883,7 +883,7 @@
       ],
       "pushed": "2026-12-30",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/caverns/",
       "version": "",
       "image": "img/caverns.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517517543/360389cc-4f5d-440e-8a85-3320a7441c36"
@@ -905,7 +905,7 @@
       ],
       "pushed": "2026-12-30",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/charts/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517434192/998ae010-3ea7-46bf-a3bd-d06f101c0ba6",
       "image": "img/charts.jpg"
@@ -927,9 +927,9 @@
         "procedural-generation",
         "voronoi"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/foundation/",
       "version": "",
       "image": "img/foundation.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517534522/71f45e7d-cd5d-463c-98e2-2636a99cfeef"
@@ -953,7 +953,7 @@
       ],
       "pushed": "2026-12-30",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/garden/",
       "version": "",
       "image": "img/garden.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517530182/d2db3cbb-f6a3-4c06-839c-381976482928"
@@ -977,7 +977,7 @@
       ],
       "pushed": "2026-12-30",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/geomath/",
       "version": "",
       "image": "img/geomath.jpg",
       "imageSource": "https://repository-images.githubusercontent.com/1517531448/941bde5c-d165-436f-80f8-d6ca45324581"
@@ -999,9 +999,9 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/menagerie/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517419653/7cf23520-e2f7-4474-9342-27e857b16e87",
       "image": "img/menagerie.jpg"
@@ -1024,7 +1024,7 @@
       ],
       "pushed": "2026-12-30",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/midi-forge/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517419949/44dde286-3e58-4223-afe8-29564393b9b0",
       "image": "img/midi-forge.jpg"
@@ -1069,9 +1069,9 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/pets/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517441680/cda1e62d-991f-410b-876f-7735caba67ba",
       "image": "img/pets.jpg"
@@ -1114,9 +1114,9 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/signs/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517395590/b2629693-3521-4583-8e35-6526b0cde255",
       "image": "img/signs.jpg"
@@ -1136,9 +1136,9 @@
         "javascript",
         "syntax-highlighting"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/skein/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517353689/6601f9c4-1c03-4f0e-b317-3cb0b1fa9700",
       "image": "img/skein.jpg"
@@ -1159,9 +1159,9 @@
         "sound-effects",
         "web-audio"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/sound-forge/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517411346/07ba4ded-7eb6-4cbf-8f30-87c9fae6c663",
       "image": "img/sound-forge.jpg"
@@ -1182,9 +1182,9 @@
         "sound-effects",
         "web-audio"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/sounds/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517411225/de7e1a46-816c-4ccb-88cf-ad35655e00cb",
       "image": "img/sounds.jpg"
@@ -1205,9 +1205,9 @@
         "opentype",
         "typography"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/typeface/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517442557/945912c9-8342-4f5e-b3d6-f8cca918c753",
       "image": "img/typeface.jpg"
@@ -1230,7 +1230,7 @@
       ],
       "pushed": "2026-12-30",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/ui-controls/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517440318/27cb85bf-bb99-4eed-9a20-127e0c58c517",
       "image": "img/ui-controls.jpg"
@@ -1251,7 +1251,7 @@
         "procedural-generation",
         "threejs"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "",
       "version": "",
@@ -1298,9 +1298,9 @@
         "water-simulation",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/water/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517419352/10cccb35-2411-450d-82a9-7124f4bfdb2e",
       "image": "img/water.jpg"
@@ -1321,9 +1321,9 @@
         "threejs",
         "weather"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/weather/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517411099/648a28c7-0498-4ca7-8be9-025c163adaf2",
       "image": "img/weather.jpg"
@@ -1345,9 +1345,9 @@
         "webgl",
         "wildlife"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/wildlife/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517419516/f110fc4f-8a05-4943-94a4-926febb69ffd",
       "image": "img/wildlife.jpg"
@@ -1369,9 +1369,9 @@
         "webgl",
         "wineries"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/wineries/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517441542/41dba40f-96bd-4306-b072-4302e26403c8",
       "image": "img/wineries.jpg"
@@ -1393,9 +1393,9 @@
         "vehicles",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/automobiles/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517547883/4cba8455-eb6b-4f8c-8fa1-e04404de4a8c",
       "image": "img/automobiles.jpg"
@@ -1407,7 +1407,7 @@
       "blurb": "AvioWeave Boating School: a browser boating-safety trainer (aids to navigation, more courses planned), built on the Ground School platform engine.",
       "alt": "",
       "url": "https://github.com/avioweave/boating-school",
-      "description": "AvioWeave Boating School: a browser boating-safety trainer (aids to navigation, more courses planned), built on the Ground School platform engine.",
+      "description": "AvioWeave Boating School: a free browser boating-safety trainer (aids to navigation, required safety equipment — 2 courses released; navigation rules, VHF radio, knots coming), built on the Ground School platform engine.",
       "topics": [
         "avioweave",
         "education",
@@ -1416,7 +1416,7 @@
         "threejs",
         "boating-safety"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "https://avioweave.github.io/boating-school/",
       "version": "",
@@ -1440,7 +1440,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "https://avioweave.github.io/buildings/",
       "version": "",
@@ -1454,11 +1454,11 @@
       "blurb": "Procedural cemetery-generation library for three.js: markers, graves, plot layout, mourning objects, paths. Part of the AvioWeave family. Vision/scoping stage.",
       "alt": "",
       "url": "https://github.com/avioweave/cemeteries",
-      "description": "Procedural cemetery-generation library for three.js: markers, graves, plot layout, mourning objects, paths. Part of the AvioWeave family. Vision/scoping stage.",
+      "description": "AvioWeave Cemeteries: procedural three.js cemetery generation - headstones, plot layout, paths, boundary fencing, and age/weathering. Part of the AvioWeave family.",
       "topics": [],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/cemeteries/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517633096/2cec1a04-d1c9-4804-a3de-583acb1c289d",
       "image": "img/cemeteries.jpg"
@@ -1480,7 +1480,7 @@
         "webgl",
         "ground-textures"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "https://avioweave.github.io/decals/",
       "version": "",
@@ -1504,9 +1504,9 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/emergency-services/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517570557/52861336-cea2-44da-bbdb-821532b19f6d",
       "image": "img/emergency-services.jpg"
@@ -1527,9 +1527,9 @@
         "javascript",
         "webhid"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/gamepad/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517595678/a39d8db8-d235-4934-bedf-376249c25e50",
       "image": "img/gamepad.jpg"
@@ -1551,9 +1551,9 @@
         "vehicles",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/heavy-equipment/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517569722/d95e5926-8261-4e19-b5d9-c6ed17cbea76",
       "image": "img/heavy-equipment.jpg"
@@ -1567,7 +1567,7 @@
       "url": "https://github.com/avioweave/interiors",
       "description": "AvioWeave Interiors: procedurally generated walkable building interiors for three.js, consistent with a real exterior footprint and known door/window positions. Part of the AvioWeave family.",
       "topics": [],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
       "demo": "https://avioweave.github.io/interiors/",
       "version": "",
@@ -1612,9 +1612,9 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/parks/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517547779/434c2d13-959d-4ad0-97a7-72d09e80ebb4",
       "image": "img/parks.jpg"
@@ -1652,9 +1652,9 @@
         "traffic",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/road-work/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517570504/b9424fee-314b-48ca-bdb6-b3c4daccb7ed",
       "image": "img/road-work.jpg"
@@ -1676,12 +1676,198 @@
         "watercraft",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/watercraft/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517547832/6d1b998d-78bc-492a-8b29-364957046a87",
       "image": "img/watercraft.jpg"
+    },
+    {
+      "name": "autopilot",
+      "group": "new",
+      "title": "AvioWeave Autopilot",
+      "blurb": "Classical-control-first flight automation for AvioWeave AI aircraft: PID hold modes (heading, altitude, airspeed, glideslope intercept), flight-plan sequencing, and multi-aircraft traffic management.",
+      "alt": "",
+      "url": "https://github.com/avioweave/autopilot",
+      "description": "Classical-control-first flight automation for AvioWeave AI aircraft: PID hold modes (heading, altitude, airspeed, glideslope intercept), flight-plan sequencing, and multi-aircraft traffic management.",
+      "topics": [],
+      "pushed": "2026-12-31",
+      "archived": false,
+      "demo": "https://avioweave.github.io/autopilot/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "carnival",
+      "group": "new",
+      "title": "AvioWeave Carnival",
+      "blurb": "AvioWeave Carnival: a traveling-show visual design library — rides, games, food and grounds, with seat/guest paths and SVG maps. Part of the AvioWeave family.",
+      "alt": "",
+      "url": "https://github.com/avioweave/carnival",
+      "description": "AvioWeave Carnival: a traveling-show visual design library — rides, games, food and grounds, with seat/guest paths and SVG maps. Part of the AvioWeave family.",
+      "topics": [
+        "avioweave",
+        "carnival",
+        "flight-simulator",
+        "procedural-generation",
+        "svg",
+        "threejs",
+        "webgl"
+      ],
+      "pushed": "2026-12-31",
+      "archived": false,
+      "demo": "https://avioweave.github.io/carnival/",
+      "version": "",
+      "imageSource": "https://repository-images.githubusercontent.com/1518622498/ac7afb75-f5c5-4453-aefd-83ee991477e0",
+      "image": "img/carnival.jpg"
+    },
+    {
+      "name": "dialogue",
+      "group": "new",
+      "title": "AvioWeave Dialogue",
+      "blurb": "placeholder",
+      "alt": "",
+      "url": "https://github.com/avioweave/dialogue",
+      "description": "placeholder",
+      "topics": [],
+      "pushed": "2026-12-31",
+      "archived": false,
+      "demo": "https://avioweave.github.io/dialogue/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "driving-school",
+      "group": "learning",
+      "title": "AvioWeave Driving School (working codename)",
+      "blurb": "AvioWeave Driving School (working codename, not yet confirmed): a browser driver's-licensing trainer (noncommercial license ladder released; CDL, motorcycle, towing, IDP and more planned), built on the Ground School platform engine.",
+      "alt": "",
+      "url": "https://github.com/avioweave/driving-school",
+      "description": "AvioWeave Driving School (working codename, unconfirmed): a browser driver's-licensing trainer. Noncommercial license ladder released; CDL, motorcycle, towing, IDP and more coming soon.",
+      "topics": [
+        "avioweave",
+        "dmv",
+        "driver-education",
+        "driving",
+        "spaced-repetition"
+      ],
+      "pushed": "2026-12-31",
+      "archived": false,
+      "demo": "https://avioweave.github.io/driving-school/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "fields",
+      "group": "new",
+      "title": "AvioWeave Fields",
+      "blurb": "Farm-scale crop fields: large plots, rows, machinery-scale spacing, seasonal PBR materials for crops. Distinct from avioweave/garden (home/backyard beds).",
+      "alt": "",
+      "url": "https://github.com/avioweave/fields",
+      "description": "Farm-scale crop fields: large plots, rows, machinery-scale spacing, seasonal PBR materials for crops. Distinct from avioweave/garden (home/backyard beds).",
+      "topics": [],
+      "pushed": "2026-12-30",
+      "archived": false,
+      "demo": "https://avioweave.github.io/fields/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "growth",
+      "group": "new",
+      "title": "AvioWeave Growth",
+      "blurb": "Shared growth/maturity engine for three.js: seasonal plant phenology (extracted from avioweave/plants) plus a generic age-stage lifecycle system (baby/child/teen/young-adult/mature/midlife/senior) for any organism. Part of the AvioWeave family.",
+      "alt": "",
+      "url": "https://github.com/avioweave/growth",
+      "description": "Shared growth/maturity engine for three.js: seasonal plant phenology (extracted from avioweave/plants) plus a generic age-stage lifecycle system (baby/child/teen/young-adult/mature/midlife/senior) for any organism. Part of the AvioWeave family.",
+      "topics": [],
+      "pushed": "2026-12-30",
+      "archived": false,
+      "demo": "https://avioweave.github.io/growth/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "mazes",
+      "group": "new",
+      "title": "AvioWeave Mazes",
+      "blurb": "Maze generation for three.js: traditional hedge/corn/hay-bale mazes from an outline + entry/exit, and mirror mazes with reflection-aware layout — overhead + first-person navigation. Part of the AvioWeave family.",
+      "alt": "",
+      "url": "https://github.com/avioweave/mazes",
+      "description": "Maze generation for three.js: traditional hedge/corn/hay-bale mazes from an outline + entry/exit, and mirror mazes with reflection-aware layout — overhead + first-person navigation. Part of the AvioWeave family.",
+      "topics": [],
+      "pushed": "2026-12-30",
+      "archived": false,
+      "demo": "https://avioweave.github.io/mazes/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "minds",
+      "group": "new",
+      "title": "AvioWeave Minds",
+      "blurb": "placeholder",
+      "alt": "",
+      "url": "https://github.com/avioweave/minds",
+      "description": "placeholder",
+      "topics": [],
+      "pushed": "2026-12-31",
+      "archived": false,
+      "demo": "https://avioweave.github.io/minds/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "pathfinding",
+      "group": "new",
+      "title": "AvioWeave Pathfinding",
+      "blurb": "placeholder",
+      "alt": "",
+      "url": "https://github.com/avioweave/pathfinding",
+      "description": "placeholder",
+      "topics": [],
+      "pushed": "2026-12-31",
+      "archived": false,
+      "demo": "https://avioweave.github.io/pathfinding/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "quests",
+      "group": "new",
+      "title": "AvioWeave Quests",
+      "blurb": "Parameterized quest templates/grammars, world-state-aware instancing, a quest state machine, and light arc chaining for AvioWeave sims.",
+      "alt": "",
+      "url": "https://github.com/avioweave/quests",
+      "description": "Parameterized quest templates/grammars, world-state-aware instancing, a quest state machine, and light arc chaining for AvioWeave sims.",
+      "topics": [],
+      "pushed": "2026-12-31",
+      "archived": false,
+      "demo": "https://avioweave.github.io/quests/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "rigging",
+      "group": "new",
+      "title": "AvioWeave Rigging",
+      "blurb": "AvioWeave Rigging: articulated joints for vehicles - hinges, linked axles, trailer connections - reusable math, no three.js required.",
+      "alt": "",
+      "url": "https://github.com/avioweave/rigging",
+      "description": "AvioWeave Rigging: articulated joints for vehicles - hinges, linked axles, trailer connections - reusable math, no three.js required.",
+      "topics": [
+        "avioweave",
+        "kinematics",
+        "rigging",
+        "three-js",
+        "typescript"
+      ],
+      "pushed": "2026-12-31",
+      "archived": false,
+      "demo": "https://avioweave.github.io/rigging/",
+      "version": "",
+      "image": ""
     }
   ]
 }
