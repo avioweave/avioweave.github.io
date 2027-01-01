@@ -64,7 +64,7 @@
         "threejs",
         "virginia"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/sim/",
       "version": "v0.3.2",
@@ -89,7 +89,7 @@
         "remote-sensing",
         "terrain"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/terrain/",
       "version": "v0.8.0",
@@ -112,7 +112,7 @@
         "openstreetmap",
         "pmtiles"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/maps/",
       "version": "v0.1.3",
@@ -134,7 +134,7 @@
         "level-of-detail",
         "threejs"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/hangar/",
       "version": "v0.12.0",
@@ -161,7 +161,7 @@
         "webgl",
         "avioweave"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/liveries/",
       "version": "v0.1.8",
@@ -185,7 +185,7 @@
         "threejs",
         "vrm"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/people/",
       "version": "v0.3.0",
@@ -212,7 +212,7 @@
         "trees",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/trees/",
       "version": "v0.4.0",
@@ -235,7 +235,7 @@
         "shaders",
         "threejs"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/materials/",
       "version": "v0.1.1",
@@ -258,7 +258,7 @@
         "terrain",
         "threejs"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/surfaces/",
       "version": "v0.1.0",
@@ -281,7 +281,7 @@
         "train-simulator",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/railroad/",
       "version": "v0.1.0",
@@ -327,7 +327,7 @@
         "gauges",
         "javascript"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/cockpit/",
       "version": "v0.4.0",
@@ -352,7 +352,7 @@
         "laser-cutting",
         "svg"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/cockpit-designer/",
       "version": "v0.4.2",
@@ -374,7 +374,7 @@
         "webhid",
         "webusb"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/instrument-panel/",
       "version": "",
@@ -396,7 +396,7 @@
         "javascript",
         "webhid"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/multi-panel/",
       "version": "",
@@ -418,7 +418,7 @@
         "radio",
         "webhid"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/radio-panel/",
       "version": "",
@@ -440,7 +440,7 @@
         "landing-gear",
         "webhid"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/switch-panel/",
       "version": "v0.2.1",
@@ -462,7 +462,7 @@
         "throttle",
         "webhid"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/throttle-quadrant/",
       "version": "",
@@ -484,7 +484,7 @@
         "throttle",
         "webhid"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/power-levers/",
       "version": "v0.4.1",
@@ -508,7 +508,7 @@
         "webhid",
         "webusb"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/knob/",
       "version": "v0.2.1",
@@ -531,7 +531,7 @@
         "webhid",
         "yoke"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/yoke/",
       "version": "v0.1.3",
@@ -553,7 +553,7 @@
         "rudder-pedals",
         "webhid"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/rudder-pedals/",
       "version": "v0.1.2",
@@ -578,7 +578,7 @@
         "throttle",
         "webhid"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/hotas/",
       "version": "v0.1.5",
@@ -602,7 +602,7 @@
         "webhid",
         "webusb"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/controls/",
       "version": "v0.1.1",
@@ -625,7 +625,7 @@
         "text-to-speech",
         "web-audio"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/radio-chatter/",
       "version": "v0.2.0",
@@ -650,10 +650,10 @@
         "text-to-speech",
         "web-audio"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/ground-school/",
-      "version": "v0.62.0",
+      "version": "v0.62.1",
       "imageSource": "https://repository-images.githubusercontent.com/1514861244/bd7be6fb-1f89-4ecb-b059-78d6c4249892",
       "image": "img/ground-school.jpg"
     },
@@ -673,7 +673,7 @@
         "webhid",
         "webusb"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/usb-tester/",
       "version": "",
@@ -696,7 +696,7 @@
         "railroad",
         "tracing"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/trace/",
       "version": "v0.2.0",
@@ -718,7 +718,7 @@
         "flight-simulator",
         "logo"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/brand-kit/",
       "version": "v0.2.1",
@@ -741,7 +741,7 @@
         "three-js",
         "threejs"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/astronomy/",
       "version": "v0.1.0",
@@ -764,7 +764,7 @@
         "simulation",
         "web-audio"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/airwaves/",
       "version": "",
@@ -788,7 +788,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/apiaries/",
       "version": "",
@@ -857,7 +857,7 @@
         "lru-cache",
         "zero-dependency"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "",
       "version": "",
@@ -881,7 +881,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/caverns/",
       "version": "",
@@ -903,7 +903,7 @@
         "framework-agnostic",
         "javascript"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/charts/",
       "version": "",
@@ -927,7 +927,7 @@
         "procedural-generation",
         "voronoi"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/foundation/",
       "version": "",
@@ -951,7 +951,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/garden/",
       "version": "",
@@ -975,7 +975,7 @@
         "spherical-geometry",
         "zero-dependency"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/geomath/",
       "version": "",
@@ -999,7 +999,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/menagerie/",
       "version": "",
@@ -1022,7 +1022,7 @@
         "procedural-generation",
         "web-audio"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/midi-forge/",
       "version": "",
@@ -1045,7 +1045,7 @@
         "npm-package",
         "web-audio"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/midi-player/",
       "version": "",
@@ -1069,7 +1069,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/pets/",
       "version": "",
@@ -1091,9 +1091,9 @@
         "javascript",
         "scripting-language"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/shuttle/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517353565/415bf15f-7396-4377-81b7-260f9a2d48de",
       "image": "img/shuttle.jpg"
@@ -1114,7 +1114,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/signs/",
       "version": "",
@@ -1159,7 +1159,7 @@
         "sound-effects",
         "web-audio"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/sound-forge/",
       "version": "",
@@ -1182,7 +1182,7 @@
         "sound-effects",
         "web-audio"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/sounds/",
       "version": "",
@@ -1205,7 +1205,7 @@
         "opentype",
         "typography"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/typeface/",
       "version": "",
@@ -1228,7 +1228,7 @@
         "javascript",
         "ui-components"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/ui-controls/",
       "version": "",
@@ -1298,7 +1298,7 @@
         "water-simulation",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/water/",
       "version": "",
@@ -1321,7 +1321,7 @@
         "threejs",
         "weather"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/weather/",
       "version": "",
@@ -1345,7 +1345,7 @@
         "webgl",
         "wildlife"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/wildlife/",
       "version": "",
@@ -1369,7 +1369,7 @@
         "webgl",
         "wineries"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/wineries/",
       "version": "",
@@ -1393,7 +1393,7 @@
         "vehicles",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/automobiles/",
       "version": "",
@@ -1416,7 +1416,7 @@
         "threejs",
         "boating-safety"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/boating-school/",
       "version": "",
@@ -1440,7 +1440,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/buildings/",
       "version": "",
@@ -1456,7 +1456,7 @@
       "url": "https://github.com/avioweave/cemeteries",
       "description": "AvioWeave Cemeteries: procedural three.js cemetery generation - headstones, plot layout, paths, boundary fencing, and age/weathering. Part of the AvioWeave family.",
       "topics": [],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/cemeteries/",
       "version": "",
@@ -1480,7 +1480,7 @@
         "webgl",
         "ground-textures"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/decals/",
       "version": "",
@@ -1527,7 +1527,7 @@
         "javascript",
         "webhid"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/gamepad/",
       "version": "",
@@ -1551,7 +1551,7 @@
         "vehicles",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/heavy-equipment/",
       "version": "",
@@ -1567,7 +1567,7 @@
       "url": "https://github.com/avioweave/interiors",
       "description": "AvioWeave Interiors: procedurally generated walkable building interiors for three.js, consistent with a real exterior footprint and known door/window positions. Part of the AvioWeave family.",
       "topics": [],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/interiors/",
       "version": "",
@@ -1588,7 +1588,7 @@
         "piano-roll",
         "typescript"
       ],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/midi-editor/",
       "version": "",
@@ -1612,7 +1612,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/parks/",
       "version": "",
@@ -1626,11 +1626,11 @@
       "blurb": "placeholder",
       "alt": "",
       "url": "https://github.com/avioweave/religious-institutions",
-      "description": "placeholder",
+      "description": "AvioWeave Religious Institutions: houses-of-worship interiors/furnishings and a baseline chapel (pews, pulpit, altar, baptismal font, lectern) built on avioweave/buildings' church layout engine.",
       "topics": [],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
-      "demo": "",
+      "demo": "https://avioweave.github.io/religious-institutions/",
       "version": "",
       "imageSource": "https://repository-images.githubusercontent.com/1517633151/e6b91872-b9ac-4de0-9ec4-fed2e4f3e82d",
       "image": "img/religious-institutions.jpg"
@@ -1652,7 +1652,7 @@
         "traffic",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/road-work/",
       "version": "",
@@ -1676,7 +1676,7 @@
         "watercraft",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/watercraft/",
       "version": "",
@@ -1692,7 +1692,7 @@
       "url": "https://github.com/avioweave/autopilot",
       "description": "Classical-control-first flight automation for AvioWeave AI aircraft: PID hold modes (heading, altitude, airspeed, glideslope intercept), flight-plan sequencing, and multi-aircraft traffic management.",
       "topics": [],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/autopilot/",
       "version": "",
@@ -1715,7 +1715,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/carnival/",
       "version": "",
@@ -1729,9 +1729,9 @@
       "blurb": "placeholder",
       "alt": "",
       "url": "https://github.com/avioweave/dialogue",
-      "description": "placeholder",
+      "description": "Branching dialogue-tree engine (data-driven JSON) with voice delivery, personality line variation, viseme hooks, and subtitles for AvioWeave NPCs",
       "topics": [],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/dialogue/",
       "version": "",
@@ -1746,7 +1746,7 @@
       "url": "https://github.com/avioweave/fields",
       "description": "Farm-scale crop fields: large plots, rows, machinery-scale spacing, seasonal PBR materials for crops. Distinct from avioweave/garden (home/backyard beds).",
       "topics": [],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/fields/",
       "version": "",
@@ -1761,7 +1761,7 @@
       "url": "https://github.com/avioweave/growth",
       "description": "Shared growth/maturity engine for three.js: seasonal plant phenology (extracted from avioweave/plants) plus a generic age-stage lifecycle system (baby/child/teen/young-adult/mature/midlife/senior) for any organism. Part of the AvioWeave family.",
       "topics": [],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/growth/",
       "version": "",
@@ -1776,7 +1776,7 @@
       "url": "https://github.com/avioweave/mazes",
       "description": "Maze generation for three.js: traditional hedge/corn/hay-bale mazes from an outline + entry/exit, and mirror mazes with reflection-aware layout — overhead + first-person navigation. Part of the AvioWeave family.",
       "topics": [],
-      "pushed": "2026-12-30",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/mazes/",
       "version": "",
@@ -1791,7 +1791,7 @@
       "url": "https://github.com/avioweave/minds",
       "description": "placeholder",
       "topics": [],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/minds/",
       "version": "",
@@ -1806,7 +1806,7 @@
       "url": "https://github.com/avioweave/pathfinding",
       "description": "placeholder",
       "topics": [],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/pathfinding/",
       "version": "",
@@ -1821,7 +1821,7 @@
       "url": "https://github.com/avioweave/quests",
       "description": "Parameterized quest templates/grammars, world-state-aware instancing, a quest state machine, and light arc chaining for AvioWeave sims.",
       "topics": [],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/quests/",
       "version": "",
@@ -1842,7 +1842,7 @@
         "three-js",
         "typescript"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/rigging/",
       "version": "",
@@ -1863,9 +1863,172 @@
         "driving",
         "spaced-repetition"
       ],
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-01",
       "archived": false,
       "demo": "https://avioweave.github.io/driving-school/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "alien-school",
+      "group": "new",
+      "title": "AvioWeave Alien School",
+      "blurb": "Saucer Academy: made-up alien flight training, split from Ground School. Part of the AvioWeave family.",
+      "alt": "",
+      "url": "https://github.com/avioweave/alien-school",
+      "description": "Saucer Academy: made-up alien flight training, split from Ground School. Part of the AvioWeave family.",
+      "topics": [],
+      "pushed": "2027-01-01",
+      "archived": false,
+      "demo": "",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "credentials",
+      "group": "new",
+      "title": "AvioWeave Credentials",
+      "blurb": "AvioWeave cross-school course-credit protocol: a frozen shared-origin localStorage namespace + tiny helper, not a backend.",
+      "alt": "",
+      "url": "https://github.com/avioweave/credentials",
+      "description": "AvioWeave cross-school course-credit protocol: a frozen shared-origin localStorage namespace + tiny helper, not a backend.",
+      "topics": [],
+      "pushed": "2027-01-01",
+      "archived": false,
+      "demo": "",
+      "version": "v0.1.1",
+      "image": ""
+    },
+    {
+      "name": "draft",
+      "group": "new",
+      "title": "AvioWeave Draft",
+      "blurb": "AvioWeave Draft: plain-language .draft.md requirement specs, compiled once into validated Shuttle scripts -- never interpreted at runtime. Part of the AvioWeave family.",
+      "alt": "",
+      "url": "https://github.com/avioweave/draft",
+      "description": "AvioWeave Draft: plain-language .draft.md requirement specs, compiled once into validated Shuttle scripts -- never interpreted at runtime. Part of the AvioWeave family.",
+      "topics": [
+        "avioweave",
+        "llm-compiler",
+        "shuttle",
+        "spec-driven"
+      ],
+      "pushed": "2027-01-01",
+      "archived": false,
+      "demo": "",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "emergency-services-school",
+      "group": "new",
+      "title": "AvioWeave Emergency Services School",
+      "blurb": "AvioWeave Emergency Services School: free browser study aid for EMS and fire apparatus basics (ambulance types/staffing, fire apparatus types and gear). Study aid only -- not a substitute for real training or certification.",
+      "alt": "",
+      "url": "https://github.com/avioweave/emergency-services-school",
+      "description": "AvioWeave Emergency Services School: free browser study aid for EMS and fire apparatus basics (ambulance types/staffing, fire apparatus types and gear). Study aid only -- not a substitute for real training or certification.",
+      "topics": [
+        "avioweave",
+        "ems",
+        "fire-apparatus",
+        "study-aid"
+      ],
+      "pushed": "2027-01-01",
+      "archived": false,
+      "demo": "https://avioweave.github.io/emergency-services-school/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "maritime-school",
+      "group": "new",
+      "title": "AvioWeave Maritime School",
+      "blurb": "AvioWeave Maritime School: Tier 2 (Professional/Commercial Mariner) of a 4-tier maritime curriculum. MMC basics, towing endorsement, tugboat/harbor ops, Captain of the Port, SAR doctrine, icebreaking. Part of the AvioWeave family.",
+      "alt": "",
+      "url": "https://github.com/avioweave/maritime-school",
+      "description": "AvioWeave Maritime School: Tier 2 (Professional/Commercial Mariner) of a 4-tier maritime curriculum. MMC basics, towing endorsement, tugboat/harbor ops, Captain of the Port, SAR doctrine, icebreaking. Part of the AvioWeave family.",
+      "topics": [
+        "avioweave",
+        "maritime",
+        "spaced-repetition",
+        "uscg",
+        "merchant-mariner"
+      ],
+      "pushed": "2027-01-01",
+      "archived": false,
+      "demo": "https://avioweave.github.io/maritime-school/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "public-school",
+      "group": "new",
+      "title": "AvioWeave Public School",
+      "blurb": "AvioWeave Public School (working codename): a browser study aid for Virginia's math Standards of Learning, the GED exam and a homeschool achievement test. Study aid only -- not a substitute for school, a diploma, the GED exam, or any required assessment. First subject: Math.",
+      "alt": "",
+      "url": "https://github.com/avioweave/public-school",
+      "description": "AvioWeave Public School (working codename): a browser study aid for Virginia's math Standards of Learning, the GED exam and a homeschool achievement test. Study aid only -- not a substitute for school, a diploma, the GED exam, or any required assessment. First subject: Math.",
+      "topics": [
+        "avioweave",
+        "ged",
+        "homeschool",
+        "math",
+        "study-aid",
+        "virginia-sol"
+      ],
+      "pushed": "2027-01-01",
+      "archived": false,
+      "demo": "https://avioweave.github.io/public-school/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "radio-school",
+      "group": "new",
+      "title": "AvioWeave Radio School",
+      "blurb": "AvioWeave Radio School: free Amateur Radio Technician (Element 2) exam prep from the live NCVEC question pool, plus how broadcast licensing works, grounded in real Front Royal, VA stations.",
+      "alt": "",
+      "url": "https://github.com/avioweave/radio-school",
+      "description": "AvioWeave Radio School: free Amateur Radio Technician (Element 2) exam prep from the live NCVEC question pool, plus how broadcast licensing works, grounded in real Front Royal, VA stations.",
+      "topics": [],
+      "pushed": "2027-01-01",
+      "archived": false,
+      "demo": "https://avioweave.github.io/radio-school/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "souvenirs",
+      "group": "new",
+      "title": "AvioWeave Souvenirs",
+      "blurb": "AvioWeave Souvenirs: a tree-shakeable three.js library of procedurally generated gift-shop merchandise (magnets, mugs, postcards, bells, spoons, shot glasses, stickers, shirts, jewelry, pins, keychains, water bottles, candles, mini bats, koozies) plus a separate tickets export. Part of the AvioWeave family.",
+      "alt": "",
+      "url": "https://github.com/avioweave/souvenirs",
+      "description": "AvioWeave Souvenirs: a tree-shakeable three.js library of procedurally generated gift-shop merchandise (magnets, mugs, postcards, bells, spoons, shot glasses, stickers, shirts, jewelry, pins, keychains, water bottles, candles, mini bats, koozies) plus a separate tickets export. Part of the AvioWeave family.",
+      "topics": [],
+      "pushed": "2027-01-01",
+      "archived": false,
+      "demo": "https://avioweave.github.io/souvenirs/",
+      "version": "",
+      "image": ""
+    },
+    {
+      "name": "transit-school",
+      "group": "new",
+      "title": "AvioWeave Transit School",
+      "blurb": "AvioWeave Transit School: free browser study aid for public transit basics (commuter/intercity rail, subway, light rail, monorail, bus). Study aid only -- not a substitute for real training or certification.",
+      "alt": "",
+      "url": "https://github.com/avioweave/transit-school",
+      "description": "AvioWeave Transit School: free browser study aid for public transit basics (commuter/intercity rail, subway, light rail, monorail, bus). Study aid only -- not a substitute for real training or certification.",
+      "topics": [
+        "avioweave",
+        "rail",
+        "study-aid",
+        "transit"
+      ],
+      "pushed": "2027-01-01",
+      "archived": false,
+      "demo": "https://avioweave.github.io/transit-school/",
       "version": "",
       "image": ""
     }

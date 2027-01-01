@@ -6,7 +6,7 @@
 [![AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.](brand/social-preview-640.jpg)](https://avioweave.github.io/)
 
 The source of https://avioweave.github.io/, the home page of [AvioWeave](https://github.com/avioweave): a family of
-<!-- count -->82<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
+<!-- count -->91<!-- /count --> small, reusable, open-source libraries and apps for flight simulation in the browser.
 Each one lives in its own repository in the [avioweave organization](https://github.com/avioweave) with its own README,
 demo and MIT license, so you can take a single piece (say, the yoke reader or the flight instruments) without the rest.
 
@@ -88,7 +88,7 @@ Free study for student pilots.
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
-| [AvioWeave Ground School](https://github.com/avioweave/ground-school) `v0.62.0` | Free browser study for student pilots, one course at a time | [Open](https://avioweave.github.io/ground-school/) |
+| [AvioWeave Ground School](https://github.com/avioweave/ground-school) `v0.62.1` | Free browser study for student pilots, one course at a time | [Open](https://avioweave.github.io/ground-school/) |
 | [AvioWeave Driving School (working codename)](https://github.com/avioweave/driving-school) | AvioWeave Driving School (working codename, not yet confirmed): a browser driver's-licensing trainer (noncommercial license ladder released; CDL, motorcycle, towing, IDP and more planned), built on the Ground School platform engine. | [Open](https://avioweave.github.io/driving-school/) |
 
 ### Tools
@@ -128,7 +128,7 @@ Recently published, not sorted into a group yet.
 | [AvioWeave Midi Forge](https://github.com/avioweave/midi-forge) | Seed-driven, genre-extensible procedural instrumentals for radio stations, ported from Kognabo's bworlds and tested (33 passing tests). Feeds Airwaves. | [Open](https://avioweave.github.io/midi-forge/) |
 | [AvioWeave Midi Player](https://github.com/avioweave/midi-player) | A standalone, npm-packageable browser MIDI player: plays MIDI by pitch-shifting a small set of synthesized/recorded samples, no third-party soundbank. | [Open](https://avioweave.github.io/midi-player/) |
 | [AvioWeave Pets](https://github.com/avioweave/pets) | Domesticated companion and working animals for browser flight sims: cats and dogs by breed, humane society context, and K-9 units. | [Open](https://avioweave.github.io/pets/) |
-| [AvioWeave Shuttle](https://github.com/avioweave/shuttle) | AvioWeave Shuttle: a declared-intent object scripting language for sim/asset scripters. |  |
+| [AvioWeave Shuttle](https://github.com/avioweave/shuttle) | AvioWeave Shuttle: a declared-intent object scripting language for sim/asset scripters. | [Open](https://avioweave.github.io/shuttle/) |
 | [AvioWeave Signs](https://github.com/avioweave/signs) | AvioWeave Signs: a sign/billboard system for roads, airports, railroads and trails — field observations are being catalogued, the geometry system itself isn't built yet. | [Open](https://avioweave.github.io/signs/) |
 | [AvioWeave Skein](https://github.com/avioweave/skein) | AvioWeave Skein: a browser IDE for Shuttle scripts, with syntax highlighting and easy git save — name under consideration, vision stage, no code yet. | [Open](https://avioweave.github.io/skein/) |
 | [AvioWeave Sound Forge](https://github.com/avioweave/sound-forge) | A browser sound-effects generator for AvioWeave, in the spirit of sfxr/bfxr but aimed at aviation and sim sounds. | [Open](https://avioweave.github.io/sound-forge/) |
@@ -152,7 +152,7 @@ Recently published, not sorted into a group yet.
 | [AvioWeave Interiors](https://github.com/avioweave/interiors) | AvioWeave Interiors: procedurally generated walkable building interiors for three.js, consistent with a real exterior footprint and known door/window positions. Part of the AvioWeave family. | [Open](https://avioweave.github.io/interiors/) |
 | [AvioWeave Midi Editor](https://github.com/avioweave/midi-editor) | Browser-based piano-roll editor for Standard MIDI Files, inspired by GameMaker Sandbox Edition's music editor UX | [Open](https://avioweave.github.io/midi-editor/) |
 | [AvioWeave Parks](https://github.com/avioweave/parks) | AvioWeave Parks: parks & recreation infrastructure for browser flight sims -- camping, trails, playgrounds, courts, fields, pools, overlooks, pedestrian bridges. | [Open](https://avioweave.github.io/parks/) |
-| [AvioWeave Religious Institutions](https://github.com/avioweave/religious-institutions) | placeholder |  |
+| [AvioWeave Religious Institutions](https://github.com/avioweave/religious-institutions) | placeholder | [Open](https://avioweave.github.io/religious-institutions/) |
 | [AvioWeave Road Work](https://github.com/avioweave/road-work) | AvioWeave Road Work: road-crew work-zone traffic control plus the road/utility work-in-progress state and equipment. | [Open](https://avioweave.github.io/road-work/) |
 | [AvioWeave Watercraft](https://github.com/avioweave/watercraft) | AvioWeave Watercraft: canoes, kayaks and small boats for browser flight sims. | [Open](https://avioweave.github.io/watercraft/) |
 | [AvioWeave Autopilot](https://github.com/avioweave/autopilot) | Classical-control-first flight automation for AvioWeave AI aircraft: PID hold modes (heading, altitude, airspeed, glideslope intercept), flight-plan sequencing, and multi-aircraft traffic management. | [Open](https://avioweave.github.io/autopilot/) |
@@ -165,6 +165,15 @@ Recently published, not sorted into a group yet.
 | [AvioWeave Pathfinding](https://github.com/avioweave/pathfinding) | placeholder | [Open](https://avioweave.github.io/pathfinding/) |
 | [AvioWeave Quests](https://github.com/avioweave/quests) | Parameterized quest templates/grammars, world-state-aware instancing, a quest state machine, and light arc chaining for AvioWeave sims. | [Open](https://avioweave.github.io/quests/) |
 | [AvioWeave Rigging](https://github.com/avioweave/rigging) | AvioWeave Rigging: articulated joints for vehicles - hinges, linked axles, trailer connections - reusable math, no three.js required. | [Open](https://avioweave.github.io/rigging/) |
+| [AvioWeave Alien School](https://github.com/avioweave/alien-school) | Saucer Academy: made-up alien flight training, split from Ground School. Part of the AvioWeave family. |  |
+| [AvioWeave Credentials](https://github.com/avioweave/credentials) `v0.1.1` | AvioWeave cross-school course-credit protocol: a frozen shared-origin localStorage namespace + tiny helper, not a backend. |  |
+| [AvioWeave Draft](https://github.com/avioweave/draft) | AvioWeave Draft: plain-language .draft.md requirement specs, compiled once into validated Shuttle scripts -- never interpreted at runtime. Part of the AvioWeave family. |  |
+| [AvioWeave Emergency Services School](https://github.com/avioweave/emergency-services-school) | AvioWeave Emergency Services School: free browser study aid for EMS and fire apparatus basics (ambulance types/staffing, fire apparatus types and gear). Study aid only -- not a substitute for real training or certification. | [Open](https://avioweave.github.io/emergency-services-school/) |
+| [AvioWeave Maritime School](https://github.com/avioweave/maritime-school) | AvioWeave Maritime School: Tier 2 (Professional/Commercial Mariner) of a 4-tier maritime curriculum. MMC basics, towing endorsement, tugboat/harbor ops, Captain of the Port, SAR doctrine, icebreaking. Part of the AvioWeave family. | [Open](https://avioweave.github.io/maritime-school/) |
+| [AvioWeave Public School](https://github.com/avioweave/public-school) | AvioWeave Public School (working codename): a browser study aid for Virginia's math Standards of Learning, the GED exam and a homeschool achievement test. Study aid only -- not a substitute for school, a diploma, the GED exam, or any required assessment. First subject: Math. | [Open](https://avioweave.github.io/public-school/) |
+| [AvioWeave Radio School](https://github.com/avioweave/radio-school) | AvioWeave Radio School: free Amateur Radio Technician (Element 2) exam prep from the live NCVEC question pool, plus how broadcast licensing works, grounded in real Front Royal, VA stations. | [Open](https://avioweave.github.io/radio-school/) |
+| [AvioWeave Souvenirs](https://github.com/avioweave/souvenirs) | AvioWeave Souvenirs: a tree-shakeable three.js library of procedurally generated gift-shop merchandise (magnets, mugs, postcards, bells, spoons, shot glasses, stickers, shirts, jewelry, pins, keychains, water bottles, candles, mini bats, koozies) plus a separate tickets export. Part of the AvioWeave family. | [Open](https://avioweave.github.io/souvenirs/) |
+| [AvioWeave Transit School](https://github.com/avioweave/transit-school) | AvioWeave Transit School: free browser study aid for public transit basics (commuter/intercity rail, subway, light rail, monorail, bus). Study aid only -- not a substitute for real training or certification. | [Open](https://avioweave.github.io/transit-school/) |
 <!-- repos:end -->
 
 ## How the pieces fit together
